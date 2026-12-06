@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="blue">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الرخص والمكونات المفتوحة — مترجم أبو إياد</title>
+<meta name="description" content="الرخص والمكونات مفتوحة المصدر المستخدمة في مترجم أبو إياد">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body{padding-bottom:30px}
+  h2.h{font-size:1.05em;margin:22px 2px 8px;color:var(--primary)}
+  .comp{padding:12px 0;border-bottom:1px solid var(--border)}
+  .comp:last-child{border-bottom:0}
+  .comp .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+  .comp b{font-size:1em}
+  .lic{font-size:.75em;padding:2px 9px;border-radius:20px;background:var(--surface-2);white-space:nowrap;direction:ltr}
+  .lic.gpl{background:color-mix(in srgb,var(--accent) 22%,var(--surface));font-weight:600}
+  .comp p{margin:4px 0;font-size:.88em;color:var(--muted)}
+  .links{display:flex;gap:12px;flex-wrap:wrap;font-size:.82em;margin-top:4px}
+  .links a{direction:ltr}
+  .note{background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:12px;padding:12px 14px;font-size:.9em;line-height:1.9}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <a class="icon-btn" href="index.html" title="رجوع" onclick="if(history.length>1&&document.referrer.includes(location.host)){history.back();return false}"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a>
+  <a class="brand" href="index.html"><img src="icons/icon-192.png" alt=""><span><b>الرخص والمكونات المفتوحة</b><small class="pl">منصة أبو إياد الرقمية</small></span></a>
+</div></header>
+<main>
+
+<div class="card">
+  <p style="margin-top:0"><b class="app">مترجم أبو إياد</b> مجاني للجميع. التصميم والشعار والشيفرة والقاموس الأساسي (<code>data/dictionary.json</code>) ملك لـ<b class="pl">منصة أبو إياد الرقمية</b>، وجميع الحقوق فيها محفوظة.</p>
+  <p style="margin-bottom:0">ويعتمد التطبيق أيضا على مكونات وبيانات مفتوحة المصدر نشكر أصحابها. تبقى هذه المكونات تحت رخصها الأصلية المذكورة أدناه، ولا تشملها عبارة "جميع الحقوق محفوظة".</p>
+</div>
+
+<h2 class="h">المحرك الذكي للترجمة</h2>
+<div class="card">
+  <div class="comp"><div class="top"><b>محرك الترجمة العصبية Bergamot / Marian <span class="muted">0.4.9</span></b><span class="lic">MPL-2.0</span></div><p>محرك ترجمة آلية عصبية يعمل داخل المتصفح (WebAssembly)، من مشروع Bergamot الأوروبي، وهو أساس الترجمة المدمجة في متصفح Firefox. الملفات في <code>lib/bergamot/</code> دون تعديل.</p>
+    <div class="links"><a href="https://github.com/browsermt/bergamot-translator" target="_blank" rel="noopener">المصدر</a><a href="https://www.mozilla.org/MPL/2.0/" target="_blank" rel="noopener">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>fxtranslate <span class="muted">0.5.0</span></b><span class="lic">MPL-2.0</span></div><p>محرك ثانٍ احتياطي (Rust/WebAssembly) لنفس النماذج، يُستخدم تلقائيا إذا لم يعمل المحرك الأول على الجهاز. عُدّل ملف التحميل فقط ليعمل في المتصفح (<code>lib/fxtranslate/</code>).</p>
+    <div class="links"><a href="https://github.com/gregtatum/translations" target="_blank" rel="noopener">المصدر</a><a href="lib/fxtranslate/LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>نماذج Firefox Translations (عربي ⇄ إنجليزي)</b><span class="lic">MPL-2.0</span></div><p>نماذج ترجمة عصبية من نوع Transformer دربتها Mozilla (الإصدار 3.0). تُنزَّل مرة واحدة من موقعك (مجلد <code>models/nmt</code>) أو من خوادم Mozilla، ويُتحقق من بصمتها SHA-256.</p>
+    <div class="links"><a href="https://github.com/mozilla/translations" target="_blank" rel="noopener">المشروع</a><a href="https://mozilla.github.io/translations/firefox-models/" target="_blank" rel="noopener">النماذج</a></div></div>
+  <div class="comp"><div class="top"><b>fzstd <span class="muted">0.1.1</span></b><span class="lic">MIT</span></div><p>فك ضغط ملفات النماذج (zstd) داخل المتصفح.</p>
+    <div class="links"><a href="https://github.com/101arrowz/fzstd" target="_blank" rel="noopener">المصدر</a><a href="lib/fzstd.LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>Transformers.js <span class="muted">3.8.1</span></b><span class="lic">Apache-2.0</span></div><p>تشغيل نماذج الترجمة داخل المتصفح.</p>
+    <div class="links"><a href="https://github.com/huggingface/transformers.js" target="_blank" rel="noopener">المصدر</a><a href="lib/TRANSFORMERS-LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>ONNX Runtime Web</b><span class="lic">MIT</span></div><p>تشغيل نماذج الذكاء الاصطناعي (مضمّن في المحرك والأصوات).</p>
+    <div class="links"><a href="https://github.com/microsoft/onnxruntime" target="_blank" rel="noopener">المصدر</a><a href="lib/ONNXRUNTIME-LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>نماذج OPUS-MT (عربي ⇄ إنجليزي)</b><span class="lic">CC BY 4.0</span></div><p>المحرك القديم، يبقى فقط لمن ثبّته سابقا. لا يُنزَّل للمستخدمين الجدد.</p>
+    <div class="links"><a href="https://github.com/Helsinki-NLP/Opus-MT" target="_blank" rel="noopener">المشروع</a><a href="https://huggingface.co/Xenova/opus-mt-ar-en" target="_blank" rel="noopener">ar→en</a><a href="https://huggingface.co/Xenova/opus-mt-en-ar" target="_blank" rel="noopener">en→ar</a></div></div>
+</div>
+
+<h2 class="h">قراءة الصور والملفات</h2>
+<div class="card">
+  <div class="comp"><div class="top"><b>Tesseract.js <span class="muted">6.0.1</span> و tesseract.js-core <span class="muted">6.1.2</span></b><span class="lic">Apache-2.0</span></div><p>قراءة النص من الصور على الجهاز.</p>
+    <div class="links"><a href="https://github.com/naptha/tesseract.js" target="_blank" rel="noopener">المصدر</a><a href="https://github.com/naptha/tesseract.js-core" target="_blank" rel="noopener">النواة</a><a href="lib/ocr/TESSERACT-LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>بيانات اللغة العربية والإنجليزية لـ Tesseract</b><span class="lic">Apache-2.0</span></div><p>ملفات ara وeng (tessdata_best).</p>
+    <div class="links"><a href="https://github.com/tesseract-ocr/tessdata_best" target="_blank" rel="noopener">المصدر</a></div></div>
+  <div class="comp"><div class="top"><b>PDF.js <span class="muted">4.10.38</span></b><span class="lic">Apache-2.0</span></div><p>قراءة ملفات PDF.</p>
+    <div class="links"><a href="https://github.com/mozilla/pdf.js" target="_blank" rel="noopener">المصدر</a><a href="lib/files/PDFJS-LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>Mammoth <span class="muted">1.13.0</span></b><span class="lic">BSD-2-Clause</span></div><p>قراءة ملفات Word.</p>
+    <div class="links"><a href="https://github.com/mwilliamson/mammoth.js" target="_blank" rel="noopener">المصدر</a><a href="lib/files/MAMMOTH-LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>JSZip <span class="muted">3.10.2</span></b><span class="lic">MIT</span></div><p>إنشاء ملفات Word المترجمة (مستخدم بموجب خيار رخصة MIT).</p>
+    <div class="links"><a href="https://github.com/Stuk/jszip" target="_blank" rel="noopener">المصدر</a><a href="lib/files/JSZIP-LICENSE" target="_blank">نص الرخصة</a></div></div>
+</div>
+
+<h2 class="h">الأصوات المدمجة</h2>
+<div class="card">
+  <div class="comp"><div class="top"><b>piper-tts-web <span class="muted">1.0.5</span></b><span class="lic">MIT</span></div><p>تشغيل أصوات Piper داخل المتصفح.</p>
+    <div class="links"><a href="https://github.com/Mintplex-Labs/piper-tts-web" target="_blank" rel="noopener">المصدر</a><a href="lib/piper/PIPER-TTS-WEB-LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>piper-wasm <span class="muted">1.0.0</span></b><span class="lic">MIT</span></div><p>نسخة WebAssembly من piper-phonemize (الملفات <code>lib/piper/piper_phonemize.*</code>).</p>
+    <div class="links"><a href="https://github.com/diffusionstudio/piper-wasm" target="_blank" rel="noopener">المصدر</a><a href="lib/piper/PIPER-WASM-LICENSE" target="_blank">نص الرخصة</a><a href="lib/piper/PIPER-WASM-BUILD.md" target="_blank">خطوات البناء</a></div></div>
+  <div class="comp"><div class="top"><b>piper-phonemize</b><span class="lic">MIT</span></div><p>تحويل النص إلى أصوات لفظية.</p>
+    <div class="links"><a href="https://github.com/rhasspy/piper-phonemize" target="_blank" rel="noopener">المصدر الأصلي</a><a href="https://github.com/wide-video/piper-phonemize" target="_blank" rel="noopener">النسخة المستخدمة في البناء</a><a href="lib/piper/PIPER-PHONEMIZE-LICENSE" target="_blank">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>eSpeak NG</b><span class="lic gpl">GPL-3.0</span></div><p>محرك النطق اللغوي المضمّن داخل <code>piper_phonemize.wasm</code> و<code>piper_phonemize.data</code>.</p>
+    <div class="links"><a href="https://github.com/rhasspy/espeak-ng" target="_blank" rel="noopener">الشيفرة المصدرية المستخدمة</a><a href="https://github.com/espeak-ng/espeak-ng" target="_blank" rel="noopener">المشروع الأصلي</a><a href="lib/piper/ESPEAK-NG-COPYING-GPL3" target="_blank">نص رخصة GPL-3.0</a></div></div>
+  <div class="comp"><div class="top"><b>أصوات Piper</b><span class="lic">حسب كل صوت</span></div><p>الأصوات العربية والإنجليزية (ar_JO-kareem، en_US-hfc_female، en_GB-alba). تُحمَّل من Hugging Face عند طلب المستخدم، ولكل صوت رخصته في ملف MODEL_CARD.</p>
+    <div class="links"><a href="https://github.com/rhasspy/piper" target="_blank" rel="noopener">مشروع Piper</a><a href="https://huggingface.co/rhasspy/piper-voices" target="_blank" rel="noopener">الأصوات ورخصها</a></div></div>
+</div>
+
+<div class="note" style="margin-top:12px">
+  <b>بخصوص رخصة GPL-3.0:</b> مكوّن eSpeak NG منشور بموجب رخصة GNU GPL الإصدار 3، وهو جزء منفصل يُستخدم فقط للأصوات المدمجة. يحق لك الحصول على شيفرته المصدرية الكاملة واستخدامها وتعديلها وإعادة توزيعها بموجب هذه الرخصة، من الروابط أعلاه. خطوات بناء الملفات المستخدمة موجودة في <a href="lib/piper/PIPER-WASM-BUILD.md" target="_blank">PIPER-WASM-BUILD.md</a>. وإذا تعذر عليك الوصول إليها، نرسلها لك عند الطلب عبر <span class="contact">صفحة "تواصل معنا"</span>.
+</div>
+
+<h2 class="h">الخط</h2>
+<div class="card">
+  <div class="comp"><div class="top"><b>IBM Plex Sans Arabic</b><span class="lic">OFL-1.1</span></div><p>خط التطبيق، مضمّن ليعمل بدون إنترنت.</p>
+    <div class="links"><a href="https://github.com/IBM/plex" target="_blank" rel="noopener">المصدر</a><a href="fonts/OFL-LICENSE" target="_blank">نص الرخصة</a></div></div>
+</div>
+
+<h2 class="h">قواعد البيانات</h2>
+<div class="card">
+  <div class="comp"><div class="top"><b>كلمات عامة — ويكاموس (Wiktionary)</b><span class="lic">CC BY-SA 3.0</span></div><p>الملفات <code>data/words-wiktionary.json</code> و<code>data/forms.json</code> (التصريفات وجموع التكسير)، مستخرجة من ويكاموس الإنجليزي. أي نسخة معدّلة منها تُنشر بنفس الرخصة. وكلمة اليوم <code>data/wod.json</code> مأخوذة من هذه الكلمات ومن جمل Tatoeba.</p>
+    <div class="links"><a href="https://en.wiktionary.org" target="_blank" rel="noopener">ويكاموس</a><a href="https://github.com/Vuizur/Wiktionary-Dictionaries" target="_blank" rel="noopener">مصدر الاستخراج</a><a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>الشبكة الدلالية العربية (Arabic WordNet) و WordNet</b><span class="lic">CC BY-SA 3.0</span></div><p>الملف <code>data/words-awn.json</code>: كلمات عربية مربوطة بمعانيها الإنجليزية، من Arabic WordNet v2 (Abouenour, Bouzoubaa, Rosso) عبر Open Multilingual Wordnet، مع Princeton WordNet 3.0 (رخصة WordNet).</p>
+    <div class="links"><a href="https://github.com/omwn/omw-data" target="_blank" rel="noopener">Open Multilingual Wordnet</a><a href="https://wordnet.princeton.edu/license-and-commercial-use" target="_blank" rel="noopener">رخصة WordNet</a><a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></div></div>
+  <div class="comp"><div class="top"><b>بيانات التشكيل — Mishkal وTashkeela</b><span class="lic">GPL / MIT</span></div><p>الملف <code>data/tashkeel.json</code> (أشهر تشكيل لكل كلمة)، بُني باستخدام أداة التشكيل Mishkal لطه زروقي على جمل القاموس، ومن مدونة Tashkeela المشكولة عبر مستودع AliOsm/arabic-text-diacritization ‏(MIT). لا يتضمن التطبيق شيفرة Mishkal نفسها.</p>
+    <div class="links"><a href="https://github.com/linuxscout/mishkal" target="_blank" rel="noopener">Mishkal</a><a href="https://github.com/AliOsm/arabic-text-diacritization" target="_blank" rel="noopener">AliOsm/arabic-text-diacritization</a></div></div>
+  <div class="comp"><div class="top"><b>جمل — مشروع Tatoeba</b><span class="lic">CC BY 2.0 FR</span></div><p>الملف <code>data/sentences.json</code>، جمل مترجمة من مساهمي Tatoeba، عبر manythings.org وLASER وBannerless-Studio/arabic (MIT).</p>
+    <div class="links"><a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a><a href="https://www.manythings.org/anki/" target="_blank" rel="noopener">manythings.org</a><a href="https://github.com/facebookresearch/LASER" target="_blank" rel="noopener">LASER</a><a href="https://github.com/Bannerless-Studio/arabic" target="_blank" rel="noopener">Bannerless-Studio</a><a href="https://creativecommons.org/licenses/by/2.0/fr/" target="_blank" rel="noopener">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>مصطلحات متخصصة — arabterm</b><span class="lic">CC BY 4.0</span></div><p>حزمة المصطلحات الاختيارية <code>data/packs/terms-*.json</code>: مصطلحات من المعاجم الموحدة ومجامع اللغة العربية والألكسو ومجمع الملك سلمان العالمي للغة العربية وFAO AGROVOC والوكالة الدولية للطاقة الذرية، كما جمعها مشروع arabterm.</p>
+    <div class="links"><a href="https://github.com/forzagreen/arabterm" target="_blank" rel="noopener">المصدر</a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">نص الرخصة</a></div></div>
+  <div class="comp"><div class="top"><b>القاموس الأساسي، والعامية، والأسماء، وجدول الأمريكي/البريطاني</b><span class="lic">© جميع الحقوق محفوظة</span></div><p><code>data/dictionary.json</code> و<code>data/sentences-curated.json</code> و<code>data/words-common.json</code> و<code>data/dialect.json</code> و<code>data/names.json</code> و<code>data/us-uk.json</code> — من إعداد <span class="pl">منصة أبو إياد الرقمية</span>.</p></div>
+</div>
+
+<p class="muted" style="font-size:.8em;text-align:center;margin-top:16px">النص الكامل لكل رخصة موجود في الروابط أعلاه وفي ملف LICENSE ضمن ملفات التطبيق.</p>
+<footer class="copy">© <span class="yr">2026</span> <span class="pl">منصة أبو إياد الرقمية</span> — جميع الحقوق محفوظة · <a href="privacy.html">سياسة الخصوصية</a> · <a href="index.html">العودة للمترجم</a></footer>
+</main>
+<script>
+try { const t = JSON.parse(localStorage.getItem('settings') || '{}').theme; if (t && ['blue','sky','mint','warm','lavender'].includes(t)) document.documentElement.dataset.theme = t; } catch (e) {}
+fetch('config.json').then(r => r.json()).then(c => {
+  document.querySelectorAll('.pl').forEach(e => e.textContent = c.platform || e.textContent);
+  document.querySelectorAll('.app').forEach(e => e.textContent = c.siteName || e.textContent);
+  document.querySelectorAll('.yr').forEach(e => e.textContent = c.copyrightYear || e.textContent);
+  if (c.contact && c.contact.email) document.querySelectorAll('.contact').forEach(el => { const a = document.createElement('a'); a.href = 'mailto:' + c.contact.email; a.textContent = c.contact.email; el.textContent = ''; el.append(a); });
+}).catch(() => {});
+</script>
+</body>
+</html>

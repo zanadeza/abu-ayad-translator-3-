@@ -1,0 +1,194 @@
+{
+  "siteName": "مترجم أبو إياد",
+  "siteNameEn": "Abu Iyad Translator",
+  "platform": "منصة أبو إياد الرقمية",
+  "platformEn": "Abu Iyad Digital Platform",
+  "tagline": "ترجمة ذكية بين العربية والإنجليزية، تعمل حتى بدون إنترنت",
+  "copyrightYear": "2026",
+  "announcement": "",
+  "dataFiles": [
+    "data/dictionary.json",
+    "data/words-core-fixes.json",
+    "data/words-extra.json",
+    "data/med-terms.json",
+    "data/med-abbr.json",
+    "data/drugs.json",
+    "data/nurse-patient.json",
+    "data/terms-medical.json",
+    "data/dialect.json",
+    "data/sentences-curated.json",
+    "data/words-wiktionary.json",
+    "data/words-awn.json",
+    "data/words-common.json",
+    "data/sentences.json",
+    "data/names.json",
+    "data/book-english-words.json",
+    "data/terms-anatomy.json",
+    "data/book-anatomy.json",
+    "data/book-anatomy-1.json",
+    "data/book-anatomy-2.json",
+    "data/book-nursing-asepsis.json",
+    "data/book-pharmacology.json",
+    "data/book-intro-nursing.json",
+    "data/book-nursing-practice.json",
+    "data/book-adult-health-1.json",
+    "data/book-adult-health-2.json",
+    "data/book-fundamentals-2.json",
+    "data/book-medical-terminology.json"
+  ],
+  "defaults": {
+    "theme": "blue",
+    "englishVariant": "both",
+    "autoTranslate": true,
+    "fontSize": "medium",
+    "speechRate": 0.95
+  },
+  "engine": {
+    "askToInstallOnFirstVisit": true,
+    "selfHosted": false,
+    "models": {
+      "ar-en": "Xenova/opus-mt-ar-en",
+      "en-ar": "Xenova/opus-mt-en-ar"
+    }
+  },
+  "about": {
+    "title": "عن مترجم أبو إياد",
+    "text": "مترجم أبو إياد هو أحد مشاريع منصة أبو إياد الرقمية. يترجم بين العربية والإنجليزية بنسختيها الأمريكية والبريطانية، ويعمل على جهازك مباشرة بدون إنترنت بعد التثبيت لأول مرة. يضم قاموسا وعبارات جاهزة ومحرك بحث ذكيا ونطقا صوتيا وسجلا لترجماتك ومحفوظاتك.",
+    "features": [
+      "ترجمة ذكية عربي ⇄ إنجليزي على جهازك",
+      "الإنجليزية الأمريكية والبريطانية معا",
+      "يعمل بدون إنترنت بعد التثبيت الأول",
+      "ترجمة بالصوت وترجمة الصور والملفات (Word وPDF)",
+      "نطق صوتي عربي وإنجليزي وأصوات مدمجة بدون إنترنت",
+      "أكثر من 240 ألف كلمة وجملة ومصطلح مع بحث ذكي يفهم التصريفات",
+      "دليل التمريض: اختصارات طبية ومصطلحات وعبارات مع المريض ومرجع للأدوية",
+      "سجل ومحفوظات تبقى على جهازك",
+      "وضع المحادثة: شخصان بلغتين على شاشة واحدة",
+      "الترجمة من أي تطبيق عبر زر المشاركة",
+      "كلمة جديدة كل يوم",
+      "يفهم العامية الشامية والفلسطينية (شو بدك؟ وين رايح؟)"
+    ]
+  },
+  "contact": {
+    "email": "",
+    "phone": ""
+  },
+  "socials": [
+    {
+      "name": "الموقع الرسمي",
+      "icon": "globe",
+      "url": "https://abuiyad1.com/"
+    },
+    {
+      "name": "واتساب",
+      "icon": "whatsapp",
+      "url": "https://wa.me/972595806913",
+      "label": "تواصل معنا مباشرة"
+    },
+    {
+      "name": "مجموعة الواتساب",
+      "icon": "whatsapp",
+      "url": "https://chat.whatsapp.com/ITxRFUtuc1O6r9Hg8AVy3c",
+      "label": "انضم إلى المجموعة"
+    },
+    {
+      "name": "فيسبوك",
+      "icon": "facebook",
+      "url": "https://www.facebook.com/share/1DdH2bCYx2/"
+    },
+    {
+      "name": "إنستغرام",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/abui.yad1",
+      "label": "@abui.yad1"
+    }
+  ],
+  "voices": {
+    "ar": "ar_JO-kareem-medium",
+    "us": "en_US-hfc_female-medium",
+    "uk": "en_GB-alba-medium"
+  },
+  "seo": {
+    "siteUrl": "https://translate.abuiyad1.com/",
+    "googleVerification": "",
+    "bingVerification": ""
+  },
+  "report": {
+    "whatsapp": "972595806913"
+  },
+  "packs": [
+    {
+      "id": "terms",
+      "name": "المصطلحات المتخصصة",
+      "desc": "تقنية، علوم، اقتصاد وقانون، هندسة، تعليم، زراعة",
+      "files": [
+        "data/packs/terms-tech.json",
+        "data/packs/terms-science.json",
+        "data/packs/terms-business.json",
+        "data/packs/terms-engineering.json",
+        "data/packs/terms-culture.json",
+        "data/packs/terms-environment.json"
+      ],
+      "count": 103335,
+      "sizeMB": 14
+    },
+    {
+      "id": "english",
+      "name": "كتب اللغة الإنجليزية",
+      "desc": "English for Palestine 5-11، Grammar in Use، Headway، الاستماع والمحادثة، القراءة 1، أوديب",
+      "files": [
+        "data/packs/book-english5.json",
+        "data/packs/book-english6.json",
+        "data/packs/book-english7.json",
+        "data/packs/book-english8.json",
+        "data/packs/book-english11.json",
+        "data/packs/book-grammar-in-use.json",
+        "data/packs/book-headway.json",
+        "data/packs/book-listening-speaking.json",
+        "data/packs/book-reading1.json",
+        "data/packs/book-oedipus.json"
+      ],
+      "count": 34920,
+      "sizeMB": 8
+    },
+    {
+      "id": "books2",
+      "name": "كتب إضافية (مصطلحات طبية متقدمة ومفردات ولسانيات وفلسفة العلم)",
+      "desc": "Medical Terminology Systems، Vocabulary in Use Advanced، Research Methods in Linguistics، What Is This Thing Called Science?",
+      "files": [
+        "data/packs/book-medical-terminology-systems.json"
+      ],
+      "count": 8938,
+      "sizeMB": 3.0
+    }
+  ],
+  "autoInstall": {
+    "enabled": true,
+    "packages": [
+      "engine",
+      "tools",
+      "terms",
+      "english",
+      "books2",
+      "voices"
+    ],
+    "note": "يُنزّل كل شيء تلقائيا مرة واحدة عند أول فتح للتطبيق",
+    "batchMB": 50
+  },
+  "notice": {
+    "enabled": false,
+    "id": "1",
+    "style": "update",
+    "title": "جديد في مترجم أبو إياد 🎉",
+    "text": "أضفنا بطاقات المراجعة والاختبارات وتدريب النطق وعبارات المواقف والتشكيل وتصدير الترجمة كصورة أو Word أو PDF.",
+    "link": "",
+    "linkText": ""
+  },
+  "notifications": {
+    "required": false,
+    "file": "notifications.json",
+    "checkEveryHours": 6,
+    "note": "required=false: الإشعارات اختيارية مع تذكير لطيف كل remindEveryDays أيام. required=true: لا يعمل التطبيق إلا بعد تفعيلها. لإرسال إشعار: أضف عنصرا جديدا في notifications.json بمعرّف (id) جديد.",
+    "remindEveryDays": 3
+  }
+}

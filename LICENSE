@@ -1,0 +1,28 @@
+حقوق النشر © 2026 منصة أبو إياد الرقمية (Abu Iyad Digital Platform). جميع الحقوق محفوظة.
+
+"مترجم أبو إياد" (Abu Iyad Translator)، بما في ذلك التصميم والشعار والشيفرة وقواعد البيانات والمحتوى، ملك لمنصة أبو إياد الرقمية.
+لا يجوز نسخ أو تعديل أو توزيع أو إعادة نشر أي جزء منه، كليا أو جزئيا، دون إذن خطي مسبق من المالك.
+
+Copyright © 2026 Abu Iyad Digital Platform. All rights reserved.
+No part of this software, its design, logo, databases or content may be copied, modified,
+distributed or republished without prior written permission from the owner.
+
+انظر أيضا صفحة licenses.html داخل التطبيق.
+
+مكونات وبيانات خارجية مستخدمة بموجب رخصها الخاصة (لا تشملها عبارة "جميع الحقوق محفوظة"):
+- Transformers.js (Hugging Face) — Apache License 2.0 — انظر lib/TRANSFORMERS-LICENSE
+- ONNX Runtime Web (Microsoft) — MIT License
+- نماذج الترجمة Helsinki-NLP OPUS-MT (عبر Xenova/opus-mt-ar-en و Xenova/opus-mt-en-ar) — CC-BY 4.0
+- data/words-wiktionary.json و data/forms.json — من ويكاموس Wiktionary — CC BY-SA 3.0
+- data/wod.json — مأخوذ من ويكاموس (CC BY-SA 3.0) وجمل Tatoeba (CC BY 2.0 FR) (https://creativecommons.org/licenses/by-sa/3.0/)
+- data/sentences.json — من مشروع Tatoeba (tatoeba.org) — CC BY 2.0 FR؛ وجزء من Bannerless-Studio/arabic — MIT
+- data/words-awn.json — Arabic WordNet v2 عبر Open Multilingual Wordnet — CC BY-SA 3.0، و Princeton WordNet 3.0 — WordNet License
+- data/packs/terms-*.json — من مشروع arabterm (github.com/forzagreen/arabterm) — CC BY 4.0
+- Tesseract.js و tesseract.js-core وبيانات اللغات (قراءة الصور) — Apache License 2.0 — lib/ocr
+- pdf.js (قراءة PDF) — Apache License 2.0 — lib/files/PDFJS-LICENSE
+- mammoth (قراءة Word) — BSD-2-Clause — lib/files/MAMMOTH-LICENSE
+- JSZip (إنشاء ملفات Word) — MIT — lib/files/JSZIP-LICENSE
+- piper-tts-web و ONNX Runtime (الأصوات المدمجة) — MIT — lib/piper
+- piper_phonemize (lib/piper/piper_phonemize.*) يتضمن eSpeak NG — GNU GPL v3. هذا مكوّن اختياري منفصل للأصوات المدمجة فقط.
+- أصوات Piper (تُحمَّل من Hugging Face عند طلب المستخدم) — لكل صوت رخصته في ملف MODEL_CARD الخاص به.
+- خط IBM Plex Sans Arabic (fonts/) — SIL Open Font License 1.1 — fonts/OFL-LICENSE

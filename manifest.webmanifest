@@ -1,0 +1,92 @@
+{
+  "name": "مترجم أبو إياد — Abu Iyad Translator",
+  "short_name": "مترجم أبو إياد",
+  "description": "مترجم مجاني عربي ⇄ إنجليزي يعمل بدون إنترنت، بالصوت والكاميرا والملفات، بالإنجليزية الأمريكية والبريطانية. من منصة أبو إياد الرقمية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f8fc",
+  "theme_color": "#1a73e8",
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "وضع المحادثة",
+      "url": "./index.html#/talk"
+    },
+    {
+      "name": "ترجمة صورة",
+      "url": "./index.html#/image"
+    },
+    {
+      "name": "ترجمة ملف",
+      "url": "./index.html#/files"
+    },
+    {
+      "name": "القاموس",
+      "url": "./index.html#/search"
+    }
+  ],
+  "id": "./",
+  "screenshots": [
+    {
+      "src": "icons/screenshot-1.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "الترجمة"
+    },
+    {
+      "src": "icons/screenshot-2.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "تنزيل للعمل بدون إنترنت"
+    },
+    {
+      "src": "icons/screenshot-wide.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "مترجم أبو إياد"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}

@@ -1,0 +1,5518 @@
+{
+"meta": {
+"name": "قاعدة بيانات مترجم أبو إياد",
+"version": 1,
+"updated": "2026-11-29",
+"count": 780
+},
+"entries": [
+{
+"ar": "مرحبا",
+"en": "hello",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 1
+},
+{
+"ar": "أهلا",
+"en": "hi",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 2
+},
+{
+"ar": "أهلا وسهلا",
+"en": "welcome",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 3
+},
+{
+"ar": "السلام عليكم",
+"en": "peace be upon you",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 4
+},
+{
+"ar": "وعليكم السلام",
+"en": "and peace be upon you too",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 5
+},
+{
+"ar": "صباح الخير",
+"en": "good morning",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 6
+},
+{
+"ar": "صباح النور",
+"en": "good morning to you too",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 7
+},
+{
+"ar": "مساء الخير",
+"en": "good evening",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 8
+},
+{
+"ar": "مساء النور",
+"en": "good evening to you too",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 9
+},
+{
+"ar": "تصبح على خير",
+"en": "good night",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 10
+},
+{
+"ar": "مع السلامة",
+"en": "goodbye",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 11
+},
+{
+"ar": "إلى اللقاء",
+"en": "see you later",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 12
+},
+{
+"ar": "شكرا",
+"en": "thank you",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 13
+},
+{
+"ar": "شكرا جزيلا",
+"en": "thank you very much",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 14
+},
+{
+"ar": "عفوا",
+"en": "you're welcome",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 15
+},
+{
+"ar": "من فضلك",
+"en": "please",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 16
+},
+{
+"ar": "لو سمحت",
+"en": "excuse me",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 17
+},
+{
+"ar": "آسف",
+"en": "sorry",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 18
+},
+{
+"ar": "أنا آسف",
+"en": "I am sorry",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 19
+},
+{
+"ar": "لا بأس",
+"en": "it's okay",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 20
+},
+{
+"ar": "نعم",
+"en": "yes",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 21
+},
+{
+"ar": "لا",
+"en": "no",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 22
+},
+{
+"ar": "ربما",
+"en": "maybe",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 23
+},
+{
+"ar": "طبعا",
+"en": "of course",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 24
+},
+{
+"ar": "تفضل",
+"en": "go ahead",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 25
+},
+{
+"ar": "مبروك",
+"en": "congratulations",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 26
+},
+{
+"ar": "عيد مبارك",
+"en": "happy Eid",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 27
+},
+{
+"ar": "رمضان كريم",
+"en": "Ramadan Kareem",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 28
+},
+{
+"ar": "عيد ميلاد سعيد",
+"en": "happy birthday",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 29
+},
+{
+"ar": "كل عام وأنتم بخير",
+"en": "many happy returns",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 30
+},
+{
+"ar": "الحمد لله",
+"en": "praise be to God",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 31
+},
+{
+"ar": "إن شاء الله",
+"en": "God willing",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 32
+},
+{
+"ar": "ما شاء الله",
+"en": "God has willed it",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 33
+},
+{
+"ar": "بالتوفيق",
+"en": "good luck",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 34
+},
+{
+"ar": "يعطيك العافية",
+"en": "may God give you health",
+"cat": "تحيات ومجاملات",
+"kind": "word",
+"id": 35
+},
+{
+"ar": "صفر",
+"en": "zero",
+"cat": "أرقام",
+"kind": "word",
+"id": 36
+},
+{
+"ar": "واحد",
+"en": "one",
+"cat": "أرقام",
+"kind": "word",
+"id": 37
+},
+{
+"ar": "اثنان",
+"en": "two",
+"cat": "أرقام",
+"kind": "word",
+"id": 38
+},
+{
+"ar": "ثلاثة",
+"en": "three",
+"cat": "أرقام",
+"kind": "word",
+"id": 39
+},
+{
+"ar": "أربعة",
+"en": "four",
+"cat": "أرقام",
+"kind": "word",
+"id": 40
+},
+{
+"ar": "خمسة",
+"en": "five",
+"cat": "أرقام",
+"kind": "word",
+"id": 41
+},
+{
+"ar": "ستة",
+"en": "six",
+"cat": "أرقام",
+"kind": "word",
+"id": 42
+},
+{
+"ar": "سبعة",
+"en": "seven",
+"cat": "أرقام",
+"kind": "word",
+"id": 43
+},
+{
+"ar": "ثمانية",
+"en": "eight",
+"cat": "أرقام",
+"kind": "word",
+"id": 44
+},
+{
+"ar": "تسعة",
+"en": "nine",
+"cat": "أرقام",
+"kind": "word",
+"id": 45
+},
+{
+"ar": "عشرة",
+"en": "ten",
+"cat": "أرقام",
+"kind": "word",
+"id": 46
+},
+{
+"ar": "أحد عشر",
+"en": "eleven",
+"cat": "أرقام",
+"kind": "word",
+"id": 47
+},
+{
+"ar": "اثنا عشر",
+"en": "twelve",
+"cat": "أرقام",
+"kind": "word",
+"id": 48
+},
+{
+"ar": "عشرون",
+"en": "twenty",
+"cat": "أرقام",
+"kind": "word",
+"id": 49
+},
+{
+"ar": "ثلاثون",
+"en": "thirty",
+"cat": "أرقام",
+"kind": "word",
+"id": 50
+},
+{
+"ar": "أربعون",
+"en": "forty",
+"cat": "أرقام",
+"kind": "word",
+"id": 51
+},
+{
+"ar": "خمسون",
+"en": "fifty",
+"cat": "أرقام",
+"kind": "word",
+"id": 52
+},
+{
+"ar": "مئة",
+"en": "hundred",
+"cat": "أرقام",
+"kind": "word",
+"id": 53
+},
+{
+"ar": "ألف",
+"en": "thousand",
+"cat": "أرقام",
+"kind": "word",
+"id": 54
+},
+{
+"ar": "مليون",
+"en": "million",
+"cat": "أرقام",
+"kind": "word",
+"id": 55
+},
+{
+"ar": "مليار",
+"en": "billion",
+"cat": "أرقام",
+"kind": "word",
+"id": 56
+},
+{
+"ar": "نصف",
+"en": "half",
+"cat": "أرقام",
+"kind": "word",
+"id": 57
+},
+{
+"ar": "ربع",
+"en": "quarter",
+"cat": "أرقام",
+"kind": "word",
+"id": 58
+},
+{
+"ar": "أول",
+"en": "first",
+"cat": "أرقام",
+"kind": "word",
+"id": 59
+},
+{
+"ar": "ثاني",
+"en": "second",
+"cat": "أرقام",
+"kind": "word",
+"id": 60
+},
+{
+"ar": "ثالث",
+"en": "third",
+"cat": "أرقام",
+"kind": "word",
+"id": 61
+},
+{
+"ar": "أخير",
+"en": "last",
+"cat": "أرقام",
+"kind": "word",
+"id": 62
+},
+{
+"ar": "لون",
+"en": "color",
+"cat": "ألوان",
+"kind": "word",
+"uk": "colour",
+"id": 63
+},
+{
+"ar": "أحمر",
+"en": "red",
+"cat": "ألوان",
+"kind": "word",
+"id": 64
+},
+{
+"ar": "أزرق",
+"en": "blue",
+"cat": "ألوان",
+"kind": "word",
+"id": 65
+},
+{
+"ar": "أخضر",
+"en": "green",
+"cat": "ألوان",
+"kind": "word",
+"id": 66
+},
+{
+"ar": "أصفر",
+"en": "yellow",
+"cat": "ألوان",
+"kind": "word",
+"id": 67
+},
+{
+"ar": "أسود",
+"en": "black",
+"cat": "ألوان",
+"kind": "word",
+"id": 68
+},
+{
+"ar": "أبيض",
+"en": "white",
+"cat": "ألوان",
+"kind": "word",
+"id": 69
+},
+{
+"ar": "برتقالي",
+"en": "orange",
+"cat": "ألوان",
+"kind": "word",
+"id": 70
+},
+{
+"ar": "بنفسجي",
+"en": "purple",
+"cat": "ألوان",
+"kind": "word",
+"id": 71
+},
+{
+"ar": "وردي",
+"en": "pink",
+"cat": "ألوان",
+"kind": "word",
+"id": 72
+},
+{
+"ar": "بني",
+"en": "brown",
+"cat": "ألوان",
+"kind": "word",
+"id": 73
+},
+{
+"ar": "رمادي",
+"en": "gray",
+"cat": "ألوان",
+"kind": "word",
+"uk": "grey",
+"id": 74
+},
+{
+"ar": "ذهبي",
+"en": "golden",
+"cat": "ألوان",
+"kind": "word",
+"id": 75
+},
+{
+"ar": "فضي",
+"en": "silver",
+"cat": "ألوان",
+"kind": "word",
+"id": 76
+},
+{
+"ar": "زيتي",
+"en": "olive",
+"cat": "ألوان",
+"kind": "word",
+"id": 77
+},
+{
+"ar": "وقت",
+"en": "time",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 78
+},
+{
+"ar": "ساعة",
+"en": "hour",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 79
+},
+{
+"ar": "دقيقة",
+"en": "minute",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 80
+},
+{
+"ar": "ثانية",
+"en": "second",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 81
+},
+{
+"ar": "يوم",
+"en": "day",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 82
+},
+{
+"ar": "أسبوع",
+"en": "week",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 83
+},
+{
+"ar": "شهر",
+"en": "month",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 84
+},
+{
+"ar": "سنة",
+"en": "year",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 85
+},
+{
+"ar": "اليوم",
+"en": "today",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 86
+},
+{
+"ar": "أمس",
+"en": "yesterday",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 87
+},
+{
+"ar": "غدا",
+"en": "tomorrow",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 88
+},
+{
+"ar": "الآن",
+"en": "now",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 89
+},
+{
+"ar": "لاحقا",
+"en": "later",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 90
+},
+{
+"ar": "صباح",
+"en": "morning",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 91
+},
+{
+"ar": "ظهر",
+"en": "noon",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 92
+},
+{
+"ar": "مساء",
+"en": "evening",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 93
+},
+{
+"ar": "ليل",
+"en": "night",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 94
+},
+{
+"ar": "السبت",
+"en": "Saturday",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 95
+},
+{
+"ar": "الأحد",
+"en": "Sunday",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 96
+},
+{
+"ar": "الاثنين",
+"en": "Monday",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 97
+},
+{
+"ar": "الثلاثاء",
+"en": "Tuesday",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 98
+},
+{
+"ar": "الأربعاء",
+"en": "Wednesday",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 99
+},
+{
+"ar": "الخميس",
+"en": "Thursday",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 100
+},
+{
+"ar": "الجمعة",
+"en": "Friday",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 101
+},
+{
+"ar": "يناير",
+"en": "January",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 102
+},
+{
+"ar": "فبراير",
+"en": "February",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 103
+},
+{
+"ar": "مارس",
+"en": "March",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 104
+},
+{
+"ar": "أبريل",
+"en": "April",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 105
+},
+{
+"ar": "مايو",
+"en": "May",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 106
+},
+{
+"ar": "يونيو",
+"en": "June",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 107
+},
+{
+"ar": "يوليو",
+"en": "July",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 108
+},
+{
+"ar": "أغسطس",
+"en": "August",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 109
+},
+{
+"ar": "سبتمبر",
+"en": "September",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 110
+},
+{
+"ar": "أكتوبر",
+"en": "October",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 111
+},
+{
+"ar": "نوفمبر",
+"en": "November",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 112
+},
+{
+"ar": "ديسمبر",
+"en": "December",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 113
+},
+{
+"ar": "ربيع",
+"en": "spring",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 114
+},
+{
+"ar": "صيف",
+"en": "summer",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 115
+},
+{
+"ar": "خريف",
+"en": "fall",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"uk": "autumn",
+"id": 116
+},
+{
+"ar": "شتاء",
+"en": "winter",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 117
+},
+{
+"ar": "عطلة",
+"en": "vacation",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"uk": "holiday",
+"id": 118
+},
+{
+"ar": "عطلة نهاية الأسبوع",
+"en": "weekend",
+"cat": "الوقت والأيام والشهور",
+"kind": "word",
+"id": 119
+},
+{
+"ar": "عائلة",
+"en": "family",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 120
+},
+{
+"ar": "أب",
+"en": "father",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 121
+},
+{
+"ar": "أم",
+"en": "mother",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 122
+},
+{
+"ar": "أخ",
+"en": "brother",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 123
+},
+{
+"ar": "أخت",
+"en": "sister",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 124
+},
+{
+"ar": "ابن",
+"en": "son",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 125
+},
+{
+"ar": "ابنة",
+"en": "daughter",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 126
+},
+{
+"ar": "جد",
+"en": "grandfather",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 127
+},
+{
+"ar": "جدة",
+"en": "grandmother",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 128
+},
+{
+"ar": "عم",
+"en": "uncle",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 129
+},
+{
+"ar": "خال",
+"en": "uncle",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 130
+},
+{
+"ar": "عمة",
+"en": "aunt",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 131
+},
+{
+"ar": "خالة",
+"en": "aunt",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 132
+},
+{
+"ar": "زوج",
+"en": "husband",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 133
+},
+{
+"ar": "زوجة",
+"en": "wife",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 134
+},
+{
+"ar": "طفل",
+"en": "child",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 135
+},
+{
+"ar": "أطفال",
+"en": "children",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 136
+},
+{
+"ar": "رضيع",
+"en": "baby",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 137
+},
+{
+"ar": "رجل",
+"en": "man",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 138
+},
+{
+"ar": "امرأة",
+"en": "woman",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 139
+},
+{
+"ar": "ولد",
+"en": "boy",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 140
+},
+{
+"ar": "بنت",
+"en": "girl",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 141
+},
+{
+"ar": "صديق",
+"en": "friend",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 142
+},
+{
+"ar": "جار",
+"en": "neighbor",
+"cat": "العائلة والناس",
+"kind": "word",
+"uk": "neighbour",
+"id": 143
+},
+{
+"ar": "ضيف",
+"en": "guest",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 144
+},
+{
+"ar": "شخص",
+"en": "person",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 145
+},
+{
+"ar": "ناس",
+"en": "people",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 146
+},
+{
+"ar": "شاب",
+"en": "young man",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 147
+},
+{
+"ar": "عريس",
+"en": "groom",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 148
+},
+{
+"ar": "عروس",
+"en": "bride",
+"cat": "العائلة والناس",
+"kind": "word",
+"id": 149
+},
+{
+"ar": "جسم",
+"en": "body",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 150
+},
+{
+"ar": "رأس",
+"en": "head",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 151
+},
+{
+"ar": "وجه",
+"en": "face",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 152
+},
+{
+"ar": "عين",
+"en": "eye",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 153
+},
+{
+"ar": "أذن",
+"en": "ear",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 154
+},
+{
+"ar": "أنف",
+"en": "nose",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 155
+},
+{
+"ar": "فم",
+"en": "mouth",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 156
+},
+{
+"ar": "سن",
+"en": "tooth",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 157
+},
+{
+"ar": "أسنان",
+"en": "teeth",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 158
+},
+{
+"ar": "لسان",
+"en": "tongue",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 159
+},
+{
+"ar": "شعر",
+"en": "hair",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 160
+},
+{
+"ar": "رقبة",
+"en": "neck",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 161
+},
+{
+"ar": "كتف",
+"en": "shoulder",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 162
+},
+{
+"ar": "ذراع",
+"en": "arm",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 163
+},
+{
+"ar": "يد",
+"en": "hand",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 164
+},
+{
+"ar": "إصبع",
+"en": "finger",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 165
+},
+{
+"ar": "صدر",
+"en": "chest",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 166
+},
+{
+"ar": "بطن",
+"en": "stomach",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 167
+},
+{
+"ar": "ظهر الإنسان",
+"en": "back",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 168
+},
+{
+"ar": "رجل الإنسان",
+"en": "leg",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 169
+},
+{
+"ar": "قدم",
+"en": "foot",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 170
+},
+{
+"ar": "ركبة",
+"en": "knee",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 171
+},
+{
+"ar": "قلب",
+"en": "heart",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 172
+},
+{
+"ar": "دم",
+"en": "blood",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 173
+},
+{
+"ar": "عظم",
+"en": "bone",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 174
+},
+{
+"ar": "جلد",
+"en": "skin",
+"cat": "جسم الإنسان",
+"kind": "word",
+"id": 175
+},
+{
+"ar": "صحة",
+"en": "health",
+"cat": "الصحة",
+"kind": "word",
+"id": 176
+},
+{
+"ar": "مستشفى",
+"en": "hospital",
+"cat": "الصحة",
+"kind": "word",
+"id": 177
+},
+{
+"ar": "طبيب",
+"en": "doctor",
+"cat": "الصحة",
+"kind": "word",
+"id": 178
+},
+{
+"ar": "ممرض",
+"en": "nurse",
+"cat": "الصحة",
+"kind": "word",
+"id": 179
+},
+{
+"ar": "صيدلية",
+"en": "pharmacy",
+"cat": "الصحة",
+"kind": "word",
+"uk": "chemist",
+"id": 180
+},
+{
+"ar": "دواء",
+"en": "medicine",
+"cat": "الصحة",
+"kind": "word",
+"id": 181
+},
+{
+"ar": "مريض",
+"en": "sick",
+"cat": "الصحة",
+"kind": "word",
+"id": 182
+},
+{
+"ar": "ألم",
+"en": "pain",
+"cat": "الصحة",
+"kind": "word",
+"id": 183
+},
+{
+"ar": "صداع",
+"en": "headache",
+"cat": "الصحة",
+"kind": "word",
+"id": 184
+},
+{
+"ar": "حمى",
+"en": "fever",
+"cat": "الصحة",
+"kind": "word",
+"id": 185
+},
+{
+"ar": "زكام",
+"en": "cold",
+"cat": "الصحة",
+"kind": "word",
+"id": 186
+},
+{
+"ar": "سعال",
+"en": "cough",
+"cat": "الصحة",
+"kind": "word",
+"id": 187
+},
+{
+"ar": "حساسية",
+"en": "allergy",
+"cat": "الصحة",
+"kind": "word",
+"id": 188
+},
+{
+"ar": "جرح",
+"en": "wound",
+"cat": "الصحة",
+"kind": "word",
+"id": 189
+},
+{
+"ar": "إسعاف",
+"en": "ambulance",
+"cat": "الصحة",
+"kind": "word",
+"id": 190
+},
+{
+"ar": "طوارئ",
+"en": "emergency",
+"cat": "الصحة",
+"kind": "word",
+"id": 191
+},
+{
+"ar": "موعد",
+"en": "appointment",
+"cat": "الصحة",
+"kind": "word",
+"id": 192
+},
+{
+"ar": "فحص",
+"en": "checkup",
+"cat": "الصحة",
+"kind": "word",
+"id": 193
+},
+{
+"ar": "عملية جراحية",
+"en": "surgery",
+"cat": "الصحة",
+"kind": "word",
+"id": 194
+},
+{
+"ar": "علاج",
+"en": "treatment",
+"cat": "الصحة",
+"kind": "word",
+"id": 195
+},
+{
+"ar": "طعام",
+"en": "food",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 196
+},
+{
+"ar": "ماء",
+"en": "water",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 197
+},
+{
+"ar": "خبز",
+"en": "bread",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 198
+},
+{
+"ar": "أرز",
+"en": "rice",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 199
+},
+{
+"ar": "لحم",
+"en": "meat",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 200
+},
+{
+"ar": "دجاج",
+"en": "chicken",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 201
+},
+{
+"ar": "سمك",
+"en": "fish",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 202
+},
+{
+"ar": "بيض",
+"en": "eggs",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 203
+},
+{
+"ar": "حليب",
+"en": "milk",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 204
+},
+{
+"ar": "جبن",
+"en": "cheese",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 205
+},
+{
+"ar": "لبن",
+"en": "yogurt",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 206
+},
+{
+"ar": "زبدة",
+"en": "butter",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 207
+},
+{
+"ar": "زيت",
+"en": "oil",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 208
+},
+{
+"ar": "زيت زيتون",
+"en": "olive oil",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 209
+},
+{
+"ar": "ملح",
+"en": "salt",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 210
+},
+{
+"ar": "سكر",
+"en": "sugar",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 211
+},
+{
+"ar": "عسل",
+"en": "honey",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 212
+},
+{
+"ar": "فلفل",
+"en": "pepper",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 213
+},
+{
+"ar": "طماطم",
+"en": "tomato",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 214
+},
+{
+"ar": "بطاطا",
+"en": "potato",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 215
+},
+{
+"ar": "بصل",
+"en": "onion",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 216
+},
+{
+"ar": "ثوم",
+"en": "garlic",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 217
+},
+{
+"ar": "خيار",
+"en": "cucumber",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 218
+},
+{
+"ar": "جزر",
+"en": "carrot",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 219
+},
+{
+"ar": "خس",
+"en": "lettuce",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 220
+},
+{
+"ar": "فاكهة",
+"en": "fruit",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 221
+},
+{
+"ar": "خضار",
+"en": "vegetables",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 222
+},
+{
+"ar": "تفاح",
+"en": "apple",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 223
+},
+{
+"ar": "موز",
+"en": "banana",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 224
+},
+{
+"ar": "برتقال",
+"en": "orange",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 225
+},
+{
+"ar": "عنب",
+"en": "grapes",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 226
+},
+{
+"ar": "تين",
+"en": "figs",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 227
+},
+{
+"ar": "تمر",
+"en": "dates",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 228
+},
+{
+"ar": "بطيخ",
+"en": "watermelon",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 229
+},
+{
+"ar": "ليمون",
+"en": "lemon",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 230
+},
+{
+"ar": "فراولة",
+"en": "strawberry",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 231
+},
+{
+"ar": "زيتون",
+"en": "olives",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 232
+},
+{
+"ar": "قهوة",
+"en": "coffee",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 233
+},
+{
+"ar": "شاي",
+"en": "tea",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 234
+},
+{
+"ar": "عصير",
+"en": "juice",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 235
+},
+{
+"ar": "حلويات",
+"en": "candy",
+"cat": "الطعام والشراب",
+"kind": "word",
+"uk": "sweets",
+"id": 236
+},
+{
+"ar": "كعكة",
+"en": "cake",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 237
+},
+{
+"ar": "بسكويت",
+"en": "cookie",
+"cat": "الطعام والشراب",
+"kind": "word",
+"uk": "biscuit",
+"id": 238
+},
+{
+"ar": "رقائق البطاطا",
+"en": "chips",
+"cat": "الطعام والشراب",
+"kind": "word",
+"uk": "crisps",
+"id": 239
+},
+{
+"ar": "بطاطا مقلية",
+"en": "french fries",
+"cat": "الطعام والشراب",
+"kind": "word",
+"uk": "chips",
+"id": 240
+},
+{
+"ar": "فطور",
+"en": "breakfast",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 241
+},
+{
+"ar": "غداء",
+"en": "lunch",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 242
+},
+{
+"ar": "عشاء",
+"en": "dinner",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 243
+},
+{
+"ar": "مطعم",
+"en": "restaurant",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 244
+},
+{
+"ar": "قائمة الطعام",
+"en": "menu",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 245
+},
+{
+"ar": "فاتورة",
+"en": "check",
+"cat": "الطعام والشراب",
+"kind": "word",
+"uk": "bill",
+"id": 246
+},
+{
+"ar": "جائع",
+"en": "hungry",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 247
+},
+{
+"ar": "عطشان",
+"en": "thirsty",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 248
+},
+{
+"ar": "لذيذ",
+"en": "delicious",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 249
+},
+{
+"ar": "حلو",
+"en": "sweet",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 250
+},
+{
+"ar": "مالح",
+"en": "salty",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 251
+},
+{
+"ar": "حار",
+"en": "spicy",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 252
+},
+{
+"ar": "فلافل",
+"en": "falafel",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 253
+},
+{
+"ar": "حمص",
+"en": "hummus",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 254
+},
+{
+"ar": "مقلوبة",
+"en": "maqluba",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 255
+},
+{
+"ar": "منسف",
+"en": "mansaf",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 256
+},
+{
+"ar": "كنافة",
+"en": "knafeh",
+"cat": "الطعام والشراب",
+"kind": "word",
+"id": 257
+},
+{
+"ar": "بيت",
+"en": "house",
+"cat": "البيت",
+"kind": "word",
+"id": 258
+},
+{
+"ar": "منزل",
+"en": "home",
+"cat": "البيت",
+"kind": "word",
+"id": 259
+},
+{
+"ar": "شقة",
+"en": "apartment",
+"cat": "البيت",
+"kind": "word",
+"uk": "flat",
+"id": 260
+},
+{
+"ar": "غرفة",
+"en": "room",
+"cat": "البيت",
+"kind": "word",
+"id": 261
+},
+{
+"ar": "غرفة نوم",
+"en": "bedroom",
+"cat": "البيت",
+"kind": "word",
+"id": 262
+},
+{
+"ar": "مطبخ",
+"en": "kitchen",
+"cat": "البيت",
+"kind": "word",
+"id": 263
+},
+{
+"ar": "حمام",
+"en": "bathroom",
+"cat": "البيت",
+"kind": "word",
+"id": 264
+},
+{
+"ar": "صالة",
+"en": "living room",
+"cat": "البيت",
+"kind": "word",
+"id": 265
+},
+{
+"ar": "باب",
+"en": "door",
+"cat": "البيت",
+"kind": "word",
+"id": 266
+},
+{
+"ar": "نافذة",
+"en": "window",
+"cat": "البيت",
+"kind": "word",
+"id": 267
+},
+{
+"ar": "سقف",
+"en": "ceiling",
+"cat": "البيت",
+"kind": "word",
+"id": 268
+},
+{
+"ar": "أرض",
+"en": "floor",
+"cat": "البيت",
+"kind": "word",
+"id": 269
+},
+{
+"ar": "جدار",
+"en": "wall",
+"cat": "البيت",
+"kind": "word",
+"id": 270
+},
+{
+"ar": "درج",
+"en": "stairs",
+"cat": "البيت",
+"kind": "word",
+"id": 271
+},
+{
+"ar": "مصعد",
+"en": "elevator",
+"cat": "البيت",
+"kind": "word",
+"uk": "lift",
+"id": 272
+},
+{
+"ar": "طابق أرضي",
+"en": "first floor",
+"cat": "البيت",
+"kind": "word",
+"uk": "ground floor",
+"id": 273
+},
+{
+"ar": "سرير",
+"en": "bed",
+"cat": "البيت",
+"kind": "word",
+"id": 274
+},
+{
+"ar": "كرسي",
+"en": "chair",
+"cat": "البيت",
+"kind": "word",
+"id": 275
+},
+{
+"ar": "طاولة",
+"en": "table",
+"cat": "البيت",
+"kind": "word",
+"id": 276
+},
+{
+"ar": "خزانة",
+"en": "closet",
+"cat": "البيت",
+"kind": "word",
+"uk": "wardrobe",
+"id": 277
+},
+{
+"ar": "مرآة",
+"en": "mirror",
+"cat": "البيت",
+"kind": "word",
+"id": 278
+},
+{
+"ar": "مفتاح",
+"en": "key",
+"cat": "البيت",
+"kind": "word",
+"id": 279
+},
+{
+"ar": "مصباح",
+"en": "lamp",
+"cat": "البيت",
+"kind": "word",
+"id": 280
+},
+{
+"ar": "ثلاجة",
+"en": "refrigerator",
+"cat": "البيت",
+"kind": "word",
+"uk": "fridge",
+"id": 281
+},
+{
+"ar": "فرن",
+"en": "oven",
+"cat": "البيت",
+"kind": "word",
+"id": 282
+},
+{
+"ar": "غسالة",
+"en": "washing machine",
+"cat": "البيت",
+"kind": "word",
+"id": 283
+},
+{
+"ar": "صنبور",
+"en": "faucet",
+"cat": "البيت",
+"kind": "word",
+"uk": "tap",
+"id": 284
+},
+{
+"ar": "قمامة",
+"en": "garbage",
+"cat": "البيت",
+"kind": "word",
+"uk": "rubbish",
+"id": 285
+},
+{
+"ar": "سلة القمامة",
+"en": "trash can",
+"cat": "البيت",
+"kind": "word",
+"uk": "bin",
+"id": 286
+},
+{
+"ar": "حديقة",
+"en": "yard",
+"cat": "البيت",
+"kind": "word",
+"uk": "garden",
+"id": 287
+},
+{
+"ar": "سطح",
+"en": "roof",
+"cat": "البيت",
+"kind": "word",
+"id": 288
+},
+{
+"ar": "ملابس",
+"en": "clothes",
+"cat": "الملابس",
+"kind": "word",
+"id": 289
+},
+{
+"ar": "قميص",
+"en": "shirt",
+"cat": "الملابس",
+"kind": "word",
+"id": 290
+},
+{
+"ar": "بنطال",
+"en": "pants",
+"cat": "الملابس",
+"kind": "word",
+"uk": "trousers",
+"id": 291
+},
+{
+"ar": "فستان",
+"en": "dress",
+"cat": "الملابس",
+"kind": "word",
+"id": 292
+},
+{
+"ar": "تنورة",
+"en": "skirt",
+"cat": "الملابس",
+"kind": "word",
+"id": 293
+},
+{
+"ar": "معطف",
+"en": "coat",
+"cat": "الملابس",
+"kind": "word",
+"id": 294
+},
+{
+"ar": "جاكيت",
+"en": "jacket",
+"cat": "الملابس",
+"kind": "word",
+"id": 295
+},
+{
+"ar": "كنزة",
+"en": "sweater",
+"cat": "الملابس",
+"kind": "word",
+"uk": "jumper",
+"id": 296
+},
+{
+"ar": "حذاء",
+"en": "shoes",
+"cat": "الملابس",
+"kind": "word",
+"id": 297
+},
+{
+"ar": "حذاء رياضي",
+"en": "sneakers",
+"cat": "الملابس",
+"kind": "word",
+"uk": "trainers",
+"id": 298
+},
+{
+"ar": "جوارب",
+"en": "socks",
+"cat": "الملابس",
+"kind": "word",
+"id": 299
+},
+{
+"ar": "قبعة",
+"en": "hat",
+"cat": "الملابس",
+"kind": "word",
+"id": 300
+},
+{
+"ar": "حزام",
+"en": "belt",
+"cat": "الملابس",
+"kind": "word",
+"id": 301
+},
+{
+"ar": "ساعة يد",
+"en": "watch",
+"cat": "الملابس",
+"kind": "word",
+"id": 302
+},
+{
+"ar": "نظارة",
+"en": "glasses",
+"cat": "الملابس",
+"kind": "word",
+"id": 303
+},
+{
+"ar": "حقيبة",
+"en": "bag",
+"cat": "الملابس",
+"kind": "word",
+"id": 304
+},
+{
+"ar": "محفظة",
+"en": "wallet",
+"cat": "الملابس",
+"kind": "word",
+"id": 305
+},
+{
+"ar": "ثوب",
+"en": "robe",
+"cat": "الملابس",
+"kind": "word",
+"id": 306
+},
+{
+"ar": "مدينة",
+"en": "city",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 307
+},
+{
+"ar": "قرية",
+"en": "village",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 308
+},
+{
+"ar": "شارع",
+"en": "street",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 309
+},
+{
+"ar": "طريق",
+"en": "road",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 310
+},
+{
+"ar": "رصيف",
+"en": "sidewalk",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"uk": "pavement",
+"id": 311
+},
+{
+"ar": "سوق",
+"en": "market",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 312
+},
+{
+"ar": "متجر",
+"en": "store",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"uk": "shop",
+"id": 313
+},
+{
+"ar": "مركز تجاري",
+"en": "mall",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"uk": "shopping centre",
+"id": 314
+},
+{
+"ar": "بنك",
+"en": "bank",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 315
+},
+{
+"ar": "مسجد",
+"en": "mosque",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 316
+},
+{
+"ar": "كنيسة",
+"en": "church",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 317
+},
+{
+"ar": "مدرسة",
+"en": "school",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 318
+},
+{
+"ar": "جامعة",
+"en": "university",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 319
+},
+{
+"ar": "مكتبة",
+"en": "library",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 320
+},
+{
+"ar": "مكتب البريد",
+"en": "post office",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 321
+},
+{
+"ar": "شرطة",
+"en": "police",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 322
+},
+{
+"ar": "محطة",
+"en": "station",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 323
+},
+{
+"ar": "مطار",
+"en": "airport",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 324
+},
+{
+"ar": "فندق",
+"en": "hotel",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 325
+},
+{
+"ar": "حديقة عامة",
+"en": "park",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 326
+},
+{
+"ar": "ملعب",
+"en": "stadium",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 327
+},
+{
+"ar": "متحف",
+"en": "museum",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 328
+},
+{
+"ar": "سينما",
+"en": "movie theater",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"uk": "cinema",
+"id": 329
+},
+{
+"ar": "موقف سيارات",
+"en": "parking lot",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"uk": "car park",
+"id": 330
+},
+{
+"ar": "إشارة المرور",
+"en": "traffic light",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 331
+},
+{
+"ar": "دوار",
+"en": "traffic circle",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"uk": "roundabout",
+"id": 332
+},
+{
+"ar": "جسر",
+"en": "bridge",
+"cat": "المدينة والأماكن",
+"kind": "word",
+"id": 333
+},
+{
+"ar": "سفر",
+"en": "travel",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 334
+},
+{
+"ar": "رحلة",
+"en": "trip",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 335
+},
+{
+"ar": "سيارة",
+"en": "car",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 336
+},
+{
+"ar": "حافلة",
+"en": "bus",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 337
+},
+{
+"ar": "سيارة أجرة",
+"en": "taxi",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 338
+},
+{
+"ar": "قطار",
+"en": "train",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 339
+},
+{
+"ar": "طائرة",
+"en": "airplane",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"uk": "aeroplane",
+"id": 340
+},
+{
+"ar": "سفينة",
+"en": "ship",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 341
+},
+{
+"ar": "دراجة",
+"en": "bicycle",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 342
+},
+{
+"ar": "شاحنة",
+"en": "truck",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"uk": "lorry",
+"id": 343
+},
+{
+"ar": "بنزين",
+"en": "gas",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"uk": "petrol",
+"id": 344
+},
+{
+"ar": "جواز سفر",
+"en": "passport",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 345
+},
+{
+"ar": "تأشيرة",
+"en": "visa",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 346
+},
+{
+"ar": "تذكرة",
+"en": "ticket",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 347
+},
+{
+"ar": "تذكرة ذهاب وإياب",
+"en": "round-trip ticket",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"uk": "return ticket",
+"id": 348
+},
+{
+"ar": "تذكرة ذهاب فقط",
+"en": "one-way ticket",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"uk": "single ticket",
+"id": 349
+},
+{
+"ar": "حقيبة سفر",
+"en": "suitcase",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 350
+},
+{
+"ar": "حجز",
+"en": "reservation",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"uk": "booking",
+"id": 351
+},
+{
+"ar": "وصول",
+"en": "arrival",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 352
+},
+{
+"ar": "مغادرة",
+"en": "departure",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 353
+},
+{
+"ar": "حدود",
+"en": "border",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 354
+},
+{
+"ar": "خريطة",
+"en": "map",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 355
+},
+{
+"ar": "يمين",
+"en": "right",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 356
+},
+{
+"ar": "يسار",
+"en": "left",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 357
+},
+{
+"ar": "مستقيم",
+"en": "straight",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 358
+},
+{
+"ar": "قريب",
+"en": "near",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 359
+},
+{
+"ar": "بعيد",
+"en": "far",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 360
+},
+{
+"ar": "شمال",
+"en": "north",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 361
+},
+{
+"ar": "جنوب",
+"en": "south",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 362
+},
+{
+"ar": "شرق",
+"en": "east",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 363
+},
+{
+"ar": "غرب",
+"en": "west",
+"cat": "السفر والمواصلات",
+"kind": "word",
+"id": 364
+},
+{
+"ar": "عمل",
+"en": "work",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 365
+},
+{
+"ar": "وظيفة",
+"en": "job",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 366
+},
+{
+"ar": "شركة",
+"en": "company",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 367
+},
+{
+"ar": "مكتب",
+"en": "office",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 368
+},
+{
+"ar": "مدير",
+"en": "manager",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 369
+},
+{
+"ar": "موظف",
+"en": "employee",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 370
+},
+{
+"ar": "راتب",
+"en": "salary",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 371
+},
+{
+"ar": "مال",
+"en": "money",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 372
+},
+{
+"ar": "نقود",
+"en": "cash",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 373
+},
+{
+"ar": "سعر",
+"en": "price",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 374
+},
+{
+"ar": "رخيص",
+"en": "cheap",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 375
+},
+{
+"ar": "غالي",
+"en": "expensive",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 376
+},
+{
+"ar": "خصم",
+"en": "discount",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 377
+},
+{
+"ar": "دفع",
+"en": "payment",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 378
+},
+{
+"ar": "بطاقة ائتمان",
+"en": "credit card",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 379
+},
+{
+"ar": "حساب بنكي",
+"en": "bank account",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 380
+},
+{
+"ar": "عقد",
+"en": "contract",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 381
+},
+{
+"ar": "اجتماع",
+"en": "meeting",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 382
+},
+{
+"ar": "مشروع",
+"en": "project",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 383
+},
+{
+"ar": "تاجر",
+"en": "merchant",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 384
+},
+{
+"ar": "زبون",
+"en": "customer",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 385
+},
+{
+"ar": "بيع",
+"en": "sale",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 386
+},
+{
+"ar": "شراء",
+"en": "purchase",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 387
+},
+{
+"ar": "ضريبة",
+"en": "tax",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 388
+},
+{
+"ar": "إيصال",
+"en": "receipt",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 389
+},
+{
+"ar": "سيرة ذاتية",
+"en": "resume",
+"cat": "العمل والمال",
+"kind": "word",
+"uk": "CV",
+"id": 390
+},
+{
+"ar": "مقابلة عمل",
+"en": "job interview",
+"cat": "العمل والمال",
+"kind": "word",
+"id": 391
+},
+{
+"ar": "إجازة",
+"en": "vacation",
+"cat": "العمل والمال",
+"kind": "word",
+"uk": "holiday",
+"id": 392
+},
+{
+"ar": "مهندس",
+"en": "engineer",
+"cat": "المهن",
+"kind": "word",
+"id": 393
+},
+{
+"ar": "معلم",
+"en": "teacher",
+"cat": "المهن",
+"kind": "word",
+"id": 394
+},
+{
+"ar": "محامي",
+"en": "lawyer",
+"cat": "المهن",
+"kind": "word",
+"id": 395
+},
+{
+"ar": "طالب",
+"en": "student",
+"cat": "المهن",
+"kind": "word",
+"id": 396
+},
+{
+"ar": "طباخ",
+"en": "cook",
+"cat": "المهن",
+"kind": "word",
+"id": 397
+},
+{
+"ar": "خباز",
+"en": "baker",
+"cat": "المهن",
+"kind": "word",
+"id": 398
+},
+{
+"ar": "سائق",
+"en": "driver",
+"cat": "المهن",
+"kind": "word",
+"id": 399
+},
+{
+"ar": "مزارع",
+"en": "farmer",
+"cat": "المهن",
+"kind": "word",
+"id": 400
+},
+{
+"ar": "نجار",
+"en": "carpenter",
+"cat": "المهن",
+"kind": "word",
+"id": 401
+},
+{
+"ar": "كهربائي",
+"en": "electrician",
+"cat": "المهن",
+"kind": "word",
+"id": 402
+},
+{
+"ar": "سباك",
+"en": "plumber",
+"cat": "المهن",
+"kind": "word",
+"id": 403
+},
+{
+"ar": "صحفي",
+"en": "journalist",
+"cat": "المهن",
+"kind": "word",
+"id": 404
+},
+{
+"ar": "مبرمج",
+"en": "programmer",
+"cat": "المهن",
+"kind": "word",
+"id": 405
+},
+{
+"ar": "مصمم",
+"en": "designer",
+"cat": "المهن",
+"kind": "word",
+"id": 406
+},
+{
+"ar": "مترجم",
+"en": "translator",
+"cat": "المهن",
+"kind": "word",
+"id": 407
+},
+{
+"ar": "محاسب",
+"en": "accountant",
+"cat": "المهن",
+"kind": "word",
+"id": 408
+},
+{
+"ar": "شرطي",
+"en": "police officer",
+"cat": "المهن",
+"kind": "word",
+"id": 409
+},
+{
+"ar": "جندي",
+"en": "soldier",
+"cat": "المهن",
+"kind": "word",
+"id": 410
+},
+{
+"ar": "فنان",
+"en": "artist",
+"cat": "المهن",
+"kind": "word",
+"id": 411
+},
+{
+"ar": "تعليم",
+"en": "education",
+"cat": "التعليم",
+"kind": "word",
+"id": 412
+},
+{
+"ar": "درس",
+"en": "lesson",
+"cat": "التعليم",
+"kind": "word",
+"id": 413
+},
+{
+"ar": "صف",
+"en": "class",
+"cat": "التعليم",
+"kind": "word",
+"id": 414
+},
+{
+"ar": "كتاب",
+"en": "book",
+"cat": "التعليم",
+"kind": "word",
+"id": 415
+},
+{
+"ar": "دفتر",
+"en": "notebook",
+"cat": "التعليم",
+"kind": "word",
+"id": 416
+},
+{
+"ar": "قلم",
+"en": "pen",
+"cat": "التعليم",
+"kind": "word",
+"id": 417
+},
+{
+"ar": "قلم رصاص",
+"en": "pencil",
+"cat": "التعليم",
+"kind": "word",
+"id": 418
+},
+{
+"ar": "ممحاة",
+"en": "eraser",
+"cat": "التعليم",
+"kind": "word",
+"uk": "rubber",
+"id": 419
+},
+{
+"ar": "ورقة",
+"en": "paper",
+"cat": "التعليم",
+"kind": "word",
+"id": 420
+},
+{
+"ar": "امتحان",
+"en": "exam",
+"cat": "التعليم",
+"kind": "word",
+"id": 421
+},
+{
+"ar": "واجب",
+"en": "homework",
+"cat": "التعليم",
+"kind": "word",
+"id": 422
+},
+{
+"ar": "سؤال",
+"en": "question",
+"cat": "التعليم",
+"kind": "word",
+"id": 423
+},
+{
+"ar": "جواب",
+"en": "answer",
+"cat": "التعليم",
+"kind": "word",
+"id": 424
+},
+{
+"ar": "لغة",
+"en": "language",
+"cat": "التعليم",
+"kind": "word",
+"id": 425
+},
+{
+"ar": "عربي",
+"en": "Arabic",
+"cat": "التعليم",
+"kind": "word",
+"id": 426
+},
+{
+"ar": "إنجليزي",
+"en": "English",
+"cat": "التعليم",
+"kind": "word",
+"id": 427
+},
+{
+"ar": "كلمة",
+"en": "word",
+"cat": "التعليم",
+"kind": "word",
+"id": 428
+},
+{
+"ar": "جملة",
+"en": "sentence",
+"cat": "التعليم",
+"kind": "word",
+"id": 429
+},
+{
+"ar": "ترجمة",
+"en": "translation",
+"cat": "التعليم",
+"kind": "word",
+"id": 430
+},
+{
+"ar": "قاموس",
+"en": "dictionary",
+"cat": "التعليم",
+"kind": "word",
+"id": 431
+},
+{
+"ar": "رياضيات",
+"en": "math",
+"cat": "التعليم",
+"kind": "word",
+"uk": "maths",
+"id": 432
+},
+{
+"ar": "علوم",
+"en": "science",
+"cat": "التعليم",
+"kind": "word",
+"id": 433
+},
+{
+"ar": "تاريخ",
+"en": "history",
+"cat": "التعليم",
+"kind": "word",
+"id": 434
+},
+{
+"ar": "جغرافيا",
+"en": "geography",
+"cat": "التعليم",
+"kind": "word",
+"id": 435
+},
+{
+"ar": "شهادة",
+"en": "certificate",
+"cat": "التعليم",
+"kind": "word",
+"id": 436
+},
+{
+"ar": "حاسوب",
+"en": "computer",
+"cat": "التقنية",
+"kind": "word",
+"id": 437
+},
+{
+"ar": "هاتف",
+"en": "phone",
+"cat": "التقنية",
+"kind": "word",
+"id": 438
+},
+{
+"ar": "هاتف محمول",
+"en": "cell phone",
+"cat": "التقنية",
+"kind": "word",
+"uk": "mobile phone",
+"id": 439
+},
+{
+"ar": "إنترنت",
+"en": "internet",
+"cat": "التقنية",
+"kind": "word",
+"id": 440
+},
+{
+"ar": "موقع إلكتروني",
+"en": "website",
+"cat": "التقنية",
+"kind": "word",
+"id": 441
+},
+{
+"ar": "تطبيق",
+"en": "application",
+"cat": "التقنية",
+"kind": "word",
+"id": 442
+},
+{
+"ar": "برنامج",
+"en": "program",
+"cat": "التقنية",
+"kind": "word",
+"uk": "programme",
+"id": 443
+},
+{
+"ar": "شاشة",
+"en": "screen",
+"cat": "التقنية",
+"kind": "word",
+"id": 444
+},
+{
+"ar": "لوحة المفاتيح",
+"en": "keyboard",
+"cat": "التقنية",
+"kind": "word",
+"id": 445
+},
+{
+"ar": "فأرة",
+"en": "mouse",
+"cat": "التقنية",
+"kind": "word",
+"id": 446
+},
+{
+"ar": "بريد إلكتروني",
+"en": "email",
+"cat": "التقنية",
+"kind": "word",
+"id": 447
+},
+{
+"ar": "كلمة المرور",
+"en": "password",
+"cat": "التقنية",
+"kind": "word",
+"id": 448
+},
+{
+"ar": "اسم المستخدم",
+"en": "username",
+"cat": "التقنية",
+"kind": "word",
+"id": 449
+},
+{
+"ar": "تحميل",
+"en": "download",
+"cat": "التقنية",
+"kind": "word",
+"id": 450
+},
+{
+"ar": "رفع",
+"en": "upload",
+"cat": "التقنية",
+"kind": "word",
+"id": 451
+},
+{
+"ar": "بحث",
+"en": "search",
+"cat": "التقنية",
+"kind": "word",
+"id": 452
+},
+{
+"ar": "ملف",
+"en": "file",
+"cat": "التقنية",
+"kind": "word",
+"id": 453
+},
+{
+"ar": "مجلد",
+"en": "folder",
+"cat": "التقنية",
+"kind": "word",
+"id": 454
+},
+{
+"ar": "صورة",
+"en": "picture",
+"cat": "التقنية",
+"kind": "word",
+"id": 455
+},
+{
+"ar": "فيديو",
+"en": "video",
+"cat": "التقنية",
+"kind": "word",
+"id": 456
+},
+{
+"ar": "رسالة",
+"en": "message",
+"cat": "التقنية",
+"kind": "word",
+"id": 457
+},
+{
+"ar": "شاحن",
+"en": "charger",
+"cat": "التقنية",
+"kind": "word",
+"id": 458
+},
+{
+"ar": "بطارية",
+"en": "battery",
+"cat": "التقنية",
+"kind": "word",
+"id": 459
+},
+{
+"ar": "شبكة",
+"en": "network",
+"cat": "التقنية",
+"kind": "word",
+"id": 460
+},
+{
+"ar": "ذكاء اصطناعي",
+"en": "artificial intelligence",
+"cat": "التقنية",
+"kind": "word",
+"id": 461
+},
+{
+"ar": "قاعدة بيانات",
+"en": "database",
+"cat": "التقنية",
+"kind": "word",
+"id": 462
+},
+{
+"ar": "تحديث",
+"en": "update",
+"cat": "التقنية",
+"kind": "word",
+"id": 463
+},
+{
+"ar": "إعدادات",
+"en": "settings",
+"cat": "التقنية",
+"kind": "word",
+"id": 464
+},
+{
+"ar": "حفظ",
+"en": "save",
+"cat": "التقنية",
+"kind": "word",
+"id": 465
+},
+{
+"ar": "حذف",
+"en": "delete",
+"cat": "التقنية",
+"kind": "word",
+"id": 466
+},
+{
+"ar": "نسخ",
+"en": "copy",
+"cat": "التقنية",
+"kind": "word",
+"id": 467
+},
+{
+"ar": "لصق",
+"en": "paste",
+"cat": "التقنية",
+"kind": "word",
+"id": 468
+},
+{
+"ar": "طبيعة",
+"en": "nature",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 469
+},
+{
+"ar": "شمس",
+"en": "sun",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 470
+},
+{
+"ar": "قمر",
+"en": "moon",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 471
+},
+{
+"ar": "نجمة",
+"en": "star",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 472
+},
+{
+"ar": "سماء",
+"en": "sky",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 473
+},
+{
+"ar": "غيمة",
+"en": "cloud",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 474
+},
+{
+"ar": "مطر",
+"en": "rain",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 475
+},
+{
+"ar": "ثلج",
+"en": "snow",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 476
+},
+{
+"ar": "ريح",
+"en": "wind",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 477
+},
+{
+"ar": "عاصفة",
+"en": "storm",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 478
+},
+{
+"ar": "طقس",
+"en": "weather",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 479
+},
+{
+"ar": "حر",
+"en": "hot",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 480
+},
+{
+"ar": "برد",
+"en": "cold",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 481
+},
+{
+"ar": "دافئ",
+"en": "warm",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 482
+},
+{
+"ar": "بحر",
+"en": "sea",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 483
+},
+{
+"ar": "نهر",
+"en": "river",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 484
+},
+{
+"ar": "جبل",
+"en": "mountain",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 485
+},
+{
+"ar": "صحراء",
+"en": "desert",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 486
+},
+{
+"ar": "غابة",
+"en": "forest",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 487
+},
+{
+"ar": "شجرة",
+"en": "tree",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 488
+},
+{
+"ar": "شجرة زيتون",
+"en": "olive tree",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 489
+},
+{
+"ar": "زهرة",
+"en": "flower",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 490
+},
+{
+"ar": "عشب",
+"en": "grass",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 491
+},
+{
+"ar": "حجر",
+"en": "stone",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 492
+},
+{
+"ar": "رمل",
+"en": "sand",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 493
+},
+{
+"ar": "نار",
+"en": "fire",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 494
+},
+{
+"ar": "هواء",
+"en": "air",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 495
+},
+{
+"ar": "تراب",
+"en": "soil",
+"cat": "الطبيعة والطقس",
+"kind": "word",
+"id": 496
+},
+{
+"ar": "حيوان",
+"en": "animal",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 497
+},
+{
+"ar": "قطة",
+"en": "cat",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 498
+},
+{
+"ar": "كلب",
+"en": "dog",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 499
+},
+{
+"ar": "حصان",
+"en": "horse",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 500
+},
+{
+"ar": "جمل",
+"en": "camel",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 501
+},
+{
+"ar": "بقرة",
+"en": "cow",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 502
+},
+{
+"ar": "خروف",
+"en": "sheep",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 503
+},
+{
+"ar": "ماعز",
+"en": "goat",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 504
+},
+{
+"ar": "دجاجة",
+"en": "hen",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 505
+},
+{
+"ar": "طائر",
+"en": "bird",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 506
+},
+{
+"ar": "حمامة",
+"en": "pigeon",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 507
+},
+{
+"ar": "أسد",
+"en": "lion",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 508
+},
+{
+"ar": "نمر",
+"en": "tiger",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 509
+},
+{
+"ar": "فيل",
+"en": "elephant",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 510
+},
+{
+"ar": "قرد",
+"en": "monkey",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 511
+},
+{
+"ar": "ذئب",
+"en": "wolf",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 512
+},
+{
+"ar": "ثعلب",
+"en": "fox",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 513
+},
+{
+"ar": "أرنب",
+"en": "rabbit",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 514
+},
+{
+"ar": "فأر",
+"en": "mouse",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 515
+},
+{
+"ar": "حمار",
+"en": "donkey",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 516
+},
+{
+"ar": "أفعى",
+"en": "snake",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 517
+},
+{
+"ar": "سمكة",
+"en": "fish",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 518
+},
+{
+"ar": "نحلة",
+"en": "bee",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 519
+},
+{
+"ar": "فراشة",
+"en": "butterfly",
+"cat": "الحيوانات",
+"kind": "word",
+"id": 520
+},
+{
+"ar": "سعيد",
+"en": "happy",
+"cat": "المشاعر",
+"kind": "word",
+"id": 521
+},
+{
+"ar": "حزين",
+"en": "sad",
+"cat": "المشاعر",
+"kind": "word",
+"id": 522
+},
+{
+"ar": "غاضب",
+"en": "angry",
+"cat": "المشاعر",
+"kind": "word",
+"id": 523
+},
+{
+"ar": "خائف",
+"en": "afraid",
+"cat": "المشاعر",
+"kind": "word",
+"id": 524
+},
+{
+"ar": "متعب",
+"en": "tired",
+"cat": "المشاعر",
+"kind": "word",
+"id": 525
+},
+{
+"ar": "مشغول",
+"en": "busy",
+"cat": "المشاعر",
+"kind": "word",
+"id": 526
+},
+{
+"ar": "قلق",
+"en": "worried",
+"cat": "المشاعر",
+"kind": "word",
+"id": 527
+},
+{
+"ar": "متحمس",
+"en": "excited",
+"cat": "المشاعر",
+"kind": "word",
+"id": 528
+},
+{
+"ar": "ملل",
+"en": "boredom",
+"cat": "المشاعر",
+"kind": "word",
+"id": 529
+},
+{
+"ar": "حب",
+"en": "love",
+"cat": "المشاعر",
+"kind": "word",
+"id": 530
+},
+{
+"ar": "كره",
+"en": "hate",
+"cat": "المشاعر",
+"kind": "word",
+"id": 531
+},
+{
+"ar": "فرح",
+"en": "joy",
+"cat": "المشاعر",
+"kind": "word",
+"id": 532
+},
+{
+"ar": "أمل",
+"en": "hope",
+"cat": "المشاعر",
+"kind": "word",
+"id": 533
+},
+{
+"ar": "خوف",
+"en": "fear",
+"cat": "المشاعر",
+"kind": "word",
+"id": 534
+},
+{
+"ar": "شوق",
+"en": "longing",
+"cat": "المشاعر",
+"kind": "word",
+"id": 535
+},
+{
+"ar": "فخور",
+"en": "proud",
+"cat": "المشاعر",
+"kind": "word",
+"id": 536
+},
+{
+"ar": "كبير",
+"en": "big",
+"cat": "صفات",
+"kind": "word",
+"id": 537
+},
+{
+"ar": "صغير",
+"en": "small",
+"cat": "صفات",
+"kind": "word",
+"id": 538
+},
+{
+"ar": "طويل",
+"en": "tall",
+"cat": "صفات",
+"kind": "word",
+"id": 539
+},
+{
+"ar": "قصير",
+"en": "short",
+"cat": "صفات",
+"kind": "word",
+"id": 540
+},
+{
+"ar": "جديد",
+"en": "new",
+"cat": "صفات",
+"kind": "word",
+"id": 541
+},
+{
+"ar": "قديم",
+"en": "old",
+"cat": "صفات",
+"kind": "word",
+"id": 542
+},
+{
+"ar": "جميل",
+"en": "beautiful",
+"cat": "صفات",
+"kind": "word",
+"id": 543
+},
+{
+"ar": "قبيح",
+"en": "ugly",
+"cat": "صفات",
+"kind": "word",
+"id": 544
+},
+{
+"ar": "جيد",
+"en": "good",
+"cat": "صفات",
+"kind": "word",
+"id": 545
+},
+{
+"ar": "سيء",
+"en": "bad",
+"cat": "صفات",
+"kind": "word",
+"id": 546
+},
+{
+"ar": "سهل",
+"en": "easy",
+"cat": "صفات",
+"kind": "word",
+"id": 547
+},
+{
+"ar": "صعب",
+"en": "difficult",
+"cat": "صفات",
+"kind": "word",
+"id": 548
+},
+{
+"ar": "سريع",
+"en": "fast",
+"cat": "صفات",
+"kind": "word",
+"id": 549
+},
+{
+"ar": "بطيء",
+"en": "slow",
+"cat": "صفات",
+"kind": "word",
+"id": 550
+},
+{
+"ar": "نظيف",
+"en": "clean",
+"cat": "صفات",
+"kind": "word",
+"id": 551
+},
+{
+"ar": "وسخ",
+"en": "dirty",
+"cat": "صفات",
+"kind": "word",
+"id": 552
+},
+{
+"ar": "ثقيل",
+"en": "heavy",
+"cat": "صفات",
+"kind": "word",
+"id": 553
+},
+{
+"ar": "خفيف",
+"en": "light",
+"cat": "صفات",
+"kind": "word",
+"id": 554
+},
+{
+"ar": "قوي",
+"en": "strong",
+"cat": "صفات",
+"kind": "word",
+"id": 555
+},
+{
+"ar": "ضعيف",
+"en": "weak",
+"cat": "صفات",
+"kind": "word",
+"id": 556
+},
+{
+"ar": "غني",
+"en": "rich",
+"cat": "صفات",
+"kind": "word",
+"id": 557
+},
+{
+"ar": "فقير",
+"en": "poor",
+"cat": "صفات",
+"kind": "word",
+"id": 558
+},
+{
+"ar": "ممتلئ",
+"en": "full",
+"cat": "صفات",
+"kind": "word",
+"id": 559
+},
+{
+"ar": "فارغ",
+"en": "empty",
+"cat": "صفات",
+"kind": "word",
+"id": 560
+},
+{
+"ar": "مفتوح",
+"en": "open",
+"cat": "صفات",
+"kind": "word",
+"id": 561
+},
+{
+"ar": "مغلق",
+"en": "closed",
+"cat": "صفات",
+"kind": "word",
+"id": 562
+},
+{
+"ar": "صحيح",
+"en": "correct",
+"cat": "صفات",
+"kind": "word",
+"id": 563
+},
+{
+"ar": "خطأ",
+"en": "wrong",
+"cat": "صفات",
+"kind": "word",
+"id": 564
+},
+{
+"ar": "مهم",
+"en": "important",
+"cat": "صفات",
+"kind": "word",
+"id": 565
+},
+{
+"ar": "ممكن",
+"en": "possible",
+"cat": "صفات",
+"kind": "word",
+"id": 566
+},
+{
+"ar": "مستحيل",
+"en": "impossible",
+"cat": "صفات",
+"kind": "word",
+"id": 567
+},
+{
+"ar": "هادئ",
+"en": "quiet",
+"cat": "صفات",
+"kind": "word",
+"id": 568
+},
+{
+"ar": "مزعج",
+"en": "noisy",
+"cat": "صفات",
+"kind": "word",
+"id": 569
+},
+{
+"ar": "لطيف",
+"en": "kind",
+"cat": "صفات",
+"kind": "word",
+"id": 570
+},
+{
+"ar": "ذكي",
+"en": "smart",
+"cat": "صفات",
+"kind": "word",
+"id": 571
+},
+{
+"ar": "يكون",
+"en": "to be",
+"cat": "أفعال",
+"kind": "word",
+"id": 572
+},
+{
+"ar": "يذهب",
+"en": "to go",
+"cat": "أفعال",
+"kind": "word",
+"id": 573
+},
+{
+"ar": "يأتي",
+"en": "to come",
+"cat": "أفعال",
+"kind": "word",
+"id": 574
+},
+{
+"ar": "يأكل",
+"en": "to eat",
+"cat": "أفعال",
+"kind": "word",
+"id": 575
+},
+{
+"ar": "يشرب",
+"en": "to drink",
+"cat": "أفعال",
+"kind": "word",
+"id": 576
+},
+{
+"ar": "ينام",
+"en": "to sleep",
+"cat": "أفعال",
+"kind": "word",
+"id": 577
+},
+{
+"ar": "يستيقظ",
+"en": "to wake up",
+"cat": "أفعال",
+"kind": "word",
+"id": 578
+},
+{
+"ar": "يكتب",
+"en": "to write",
+"cat": "أفعال",
+"kind": "word",
+"id": 579
+},
+{
+"ar": "يقرأ",
+"en": "to read",
+"cat": "أفعال",
+"kind": "word",
+"id": 580
+},
+{
+"ar": "يتكلم",
+"en": "to speak",
+"cat": "أفعال",
+"kind": "word",
+"id": 581
+},
+{
+"ar": "يسمع",
+"en": "to hear",
+"cat": "أفعال",
+"kind": "word",
+"id": 582
+},
+{
+"ar": "يرى",
+"en": "to see",
+"cat": "أفعال",
+"kind": "word",
+"id": 583
+},
+{
+"ar": "يفهم",
+"en": "to understand",
+"cat": "أفعال",
+"kind": "word",
+"id": 584
+},
+{
+"ar": "يعرف",
+"en": "to know",
+"cat": "أفعال",
+"kind": "word",
+"id": 585
+},
+{
+"ar": "يريد",
+"en": "to want",
+"cat": "أفعال",
+"kind": "word",
+"id": 586
+},
+{
+"ar": "يحب",
+"en": "to love",
+"cat": "أفعال",
+"kind": "word",
+"id": 587
+},
+{
+"ar": "يعمل",
+"en": "to work",
+"cat": "أفعال",
+"kind": "word",
+"id": 588
+},
+{
+"ar": "يدرس",
+"en": "to study",
+"cat": "أفعال",
+"kind": "word",
+"id": 589
+},
+{
+"ar": "يتعلم",
+"en": "to learn",
+"cat": "أفعال",
+"kind": "word",
+"id": 590
+},
+{
+"ar": "يعلم",
+"en": "to teach",
+"cat": "أفعال",
+"kind": "word",
+"id": 591
+},
+{
+"ar": "يشتري",
+"en": "to buy",
+"cat": "أفعال",
+"kind": "word",
+"id": 592
+},
+{
+"ar": "يبيع",
+"en": "to sell",
+"cat": "أفعال",
+"kind": "word",
+"id": 593
+},
+{
+"ar": "يدفع",
+"en": "to pay",
+"cat": "أفعال",
+"kind": "word",
+"id": 594
+},
+{
+"ar": "يفتح",
+"en": "to open",
+"cat": "أفعال",
+"kind": "word",
+"id": 595
+},
+{
+"ar": "يغلق",
+"en": "to close",
+"cat": "أفعال",
+"kind": "word",
+"id": 596
+},
+{
+"ar": "يجلس",
+"en": "to sit",
+"cat": "أفعال",
+"kind": "word",
+"id": 597
+},
+{
+"ar": "يقف",
+"en": "to stand",
+"cat": "أفعال",
+"kind": "word",
+"id": 598
+},
+{
+"ar": "يمشي",
+"en": "to walk",
+"cat": "أفعال",
+"kind": "word",
+"id": 599
+},
+{
+"ar": "يركض",
+"en": "to run",
+"cat": "أفعال",
+"kind": "word",
+"id": 600
+},
+{
+"ar": "يسافر",
+"en": "to travel",
+"cat": "أفعال",
+"kind": "word",
+"id": 601
+},
+{
+"ar": "يساعد",
+"en": "to help",
+"cat": "أفعال",
+"kind": "word",
+"id": 602
+},
+{
+"ar": "يسأل",
+"en": "to ask",
+"cat": "أفعال",
+"kind": "word",
+"id": 603
+},
+{
+"ar": "يجيب",
+"en": "to answer",
+"cat": "أفعال",
+"kind": "word",
+"id": 604
+},
+{
+"ar": "ينتظر",
+"en": "to wait",
+"cat": "أفعال",
+"kind": "word",
+"id": 605
+},
+{
+"ar": "يبحث",
+"en": "to search",
+"cat": "أفعال",
+"kind": "word",
+"id": 606
+},
+{
+"ar": "يجد",
+"en": "to find",
+"cat": "أفعال",
+"kind": "word",
+"id": 607
+},
+{
+"ar": "يعطي",
+"en": "to give",
+"cat": "أفعال",
+"kind": "word",
+"id": 608
+},
+{
+"ar": "يأخذ",
+"en": "to take",
+"cat": "أفعال",
+"kind": "word",
+"id": 609
+},
+{
+"ar": "يضع",
+"en": "to put",
+"cat": "أفعال",
+"kind": "word",
+"id": 610
+},
+{
+"ar": "يلعب",
+"en": "to play",
+"cat": "أفعال",
+"kind": "word",
+"id": 611
+},
+{
+"ar": "يطبخ",
+"en": "to cook",
+"cat": "أفعال",
+"kind": "word",
+"id": 612
+},
+{
+"ar": "يغسل",
+"en": "to wash",
+"cat": "أفعال",
+"kind": "word",
+"id": 613
+},
+{
+"ar": "ينظف",
+"en": "to clean",
+"cat": "أفعال",
+"kind": "word",
+"id": 614
+},
+{
+"ar": "يتصل",
+"en": "to call",
+"cat": "أفعال",
+"kind": "word",
+"id": 615
+},
+{
+"ar": "يرسل",
+"en": "to send",
+"cat": "أفعال",
+"kind": "word",
+"id": 616
+},
+{
+"ar": "يستقبل",
+"en": "to receive",
+"cat": "أفعال",
+"kind": "word",
+"id": 617
+},
+{
+"ar": "يبدأ",
+"en": "to start",
+"cat": "أفعال",
+"kind": "word",
+"id": 618
+},
+{
+"ar": "ينتهي",
+"en": "to finish",
+"cat": "أفعال",
+"kind": "word",
+"id": 619
+},
+{
+"ar": "يحاول",
+"en": "to try",
+"cat": "أفعال",
+"kind": "word",
+"id": 620
+},
+{
+"ar": "يتذكر",
+"en": "to remember",
+"cat": "أفعال",
+"kind": "word",
+"id": 621
+},
+{
+"ar": "ينسى",
+"en": "to forget",
+"cat": "أفعال",
+"kind": "word",
+"id": 622
+},
+{
+"ar": "يفكر",
+"en": "to think",
+"cat": "أفعال",
+"kind": "word",
+"id": 623
+},
+{
+"ar": "يشعر",
+"en": "to feel",
+"cat": "أفعال",
+"kind": "word",
+"id": 624
+},
+{
+"ar": "يضحك",
+"en": "to laugh",
+"cat": "أفعال",
+"kind": "word",
+"id": 625
+},
+{
+"ar": "يبكي",
+"en": "to cry",
+"cat": "أفعال",
+"kind": "word",
+"id": 626
+},
+{
+"ar": "يعيش",
+"en": "to live",
+"cat": "أفعال",
+"kind": "word",
+"id": 627
+},
+{
+"ar": "يموت",
+"en": "to die",
+"cat": "أفعال",
+"kind": "word",
+"id": 628
+},
+{
+"ar": "يترجم",
+"en": "to translate",
+"cat": "أفعال",
+"kind": "word",
+"id": 629
+},
+{
+"ar": "يستطيع",
+"en": "can",
+"cat": "أفعال",
+"kind": "word",
+"id": 630
+},
+{
+"ar": "رياضة",
+"en": "sport",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 631
+},
+{
+"ar": "كرة القدم",
+"en": "soccer",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"uk": "football",
+"id": 632
+},
+{
+"ar": "كرة السلة",
+"en": "basketball",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 633
+},
+{
+"ar": "سباحة",
+"en": "swimming",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 634
+},
+{
+"ar": "جري",
+"en": "running",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 635
+},
+{
+"ar": "مباراة",
+"en": "match",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 636
+},
+{
+"ar": "فريق",
+"en": "team",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 637
+},
+{
+"ar": "لاعب",
+"en": "player",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 638
+},
+{
+"ar": "هدف",
+"en": "goal",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 639
+},
+{
+"ar": "فوز",
+"en": "win",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 640
+},
+{
+"ar": "خسارة",
+"en": "loss",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 641
+},
+{
+"ar": "هواية",
+"en": "hobby",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 642
+},
+{
+"ar": "رسم",
+"en": "drawing",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 643
+},
+{
+"ar": "موسيقى",
+"en": "music",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 644
+},
+{
+"ar": "غناء",
+"en": "singing",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 645
+},
+{
+"ar": "قراءة",
+"en": "reading",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 646
+},
+{
+"ar": "تصوير",
+"en": "photography",
+"cat": "الرياضة والهوايات",
+"kind": "word",
+"id": 647
+},
+{
+"ar": "أنا",
+"en": "I",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 648
+},
+{
+"ar": "أنت",
+"en": "you",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 649
+},
+{
+"ar": "هو",
+"en": "he",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 650
+},
+{
+"ar": "هي",
+"en": "she",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 651
+},
+{
+"ar": "نحن",
+"en": "we",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 652
+},
+{
+"ar": "هم",
+"en": "they",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 653
+},
+{
+"ar": "هذا",
+"en": "this",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 654
+},
+{
+"ar": "هذه",
+"en": "this",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 655
+},
+{
+"ar": "ذلك",
+"en": "that",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 656
+},
+{
+"ar": "هنا",
+"en": "here",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 657
+},
+{
+"ar": "هناك",
+"en": "there",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 658
+},
+{
+"ar": "ماذا",
+"en": "what",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 659
+},
+{
+"ar": "من",
+"en": "who",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 660
+},
+{
+"ar": "أين",
+"en": "where",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 661
+},
+{
+"ar": "متى",
+"en": "when",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 662
+},
+{
+"ar": "لماذا",
+"en": "why",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 663
+},
+{
+"ar": "كيف",
+"en": "how",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 664
+},
+{
+"ar": "كم",
+"en": "how much",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 665
+},
+{
+"ar": "أي",
+"en": "which",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 666
+},
+{
+"ar": "و",
+"en": "and",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 667
+},
+{
+"ar": "أو",
+"en": "or",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 668
+},
+{
+"ar": "لكن",
+"en": "but",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 669
+},
+{
+"ar": "مع",
+"en": "with",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 670
+},
+{
+"ar": "بدون",
+"en": "without",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 671
+},
+{
+"ar": "في",
+"en": "in",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 672
+},
+{
+"ar": "على",
+"en": "on",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 673
+},
+{
+"ar": "تحت",
+"en": "under",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 674
+},
+{
+"ar": "فوق",
+"en": "above",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 675
+},
+{
+"ar": "بين",
+"en": "between",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 676
+},
+{
+"ar": "قبل",
+"en": "before",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 677
+},
+{
+"ar": "بعد",
+"en": "after",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 678
+},
+{
+"ar": "كل",
+"en": "all",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 679
+},
+{
+"ar": "بعض",
+"en": "some",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 680
+},
+{
+"ar": "كثير",
+"en": "many",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 681
+},
+{
+"ar": "قليل",
+"en": "few",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 682
+},
+{
+"ar": "جدا",
+"en": "very",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 683
+},
+{
+"ar": "أيضا",
+"en": "also",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 684
+},
+{
+"ar": "فقط",
+"en": "only",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 685
+},
+{
+"ar": "دائما",
+"en": "always",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 686
+},
+{
+"ar": "أبدا",
+"en": "never",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 687
+},
+{
+"ar": "أحيانا",
+"en": "sometimes",
+"cat": "كلمات أساسية",
+"kind": "word",
+"id": 688
+},
+{
+"ar": "كيف حالك؟",
+"en": "How are you?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 689
+},
+{
+"ar": "أنا بخير، شكرا",
+"en": "I'm fine, thank you.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 690
+},
+{
+"ar": "ما اسمك؟",
+"en": "What is your name?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 691
+},
+{
+"ar": "اسمي أبو إياد",
+"en": "My name is Abu Ayad.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 692
+},
+{
+"ar": "من أين أنت؟",
+"en": "Where are you from?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 693
+},
+{
+"ar": "أنا من فلسطين",
+"en": "I am from Palestine.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 694
+},
+{
+"ar": "تشرفت بمعرفتك",
+"en": "Nice to meet you.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 695
+},
+{
+"ar": "كم عمرك؟",
+"en": "How old are you?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 696
+},
+{
+"ar": "أين تسكن؟",
+"en": "Where do you live?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 697
+},
+{
+"ar": "ماذا تعمل؟",
+"en": "What do you do for a living?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 698
+},
+{
+"ar": "هل تتكلم العربية؟",
+"en": "Do you speak Arabic?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 699
+},
+{
+"ar": "هل تتكلم الإنجليزية؟",
+"en": "Do you speak English?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 700
+},
+{
+"ar": "أتكلم قليلا من الإنجليزية",
+"en": "I speak a little English.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 701
+},
+{
+"ar": "لا أفهم",
+"en": "I don't understand.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 702
+},
+{
+"ar": "هل يمكنك التكلم ببطء؟",
+"en": "Can you speak slowly, please?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 703
+},
+{
+"ar": "هل يمكنك أن تعيد من فضلك؟",
+"en": "Could you repeat that, please?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 704
+},
+{
+"ar": "ماذا يعني هذا؟",
+"en": "What does this mean?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 705
+},
+{
+"ar": "كيف أقول هذا بالإنجليزية؟",
+"en": "How do I say this in English?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 706
+},
+{
+"ar": "لا أعرف",
+"en": "I don't know.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 707
+},
+{
+"ar": "أنا موافق",
+"en": "I agree.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 708
+},
+{
+"ar": "لا مشكلة",
+"en": "No problem.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 709
+},
+{
+"ar": "انتظر لحظة",
+"en": "Wait a moment.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 710
+},
+{
+"ar": "أراك غدا",
+"en": "See you tomorrow.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 711
+},
+{
+"ar": "أراك لاحقا",
+"en": "See you later.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 712
+},
+{
+"ar": "اعتن بنفسك",
+"en": "Take care.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 713
+},
+{
+"ar": "أنا أحبك",
+"en": "I love you.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 714
+},
+{
+"ar": "أنا مشتاق لك",
+"en": "I miss you.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 715
+},
+{
+"ar": "ما الأخبار؟",
+"en": "What's new?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 716
+},
+{
+"ar": "كيف كان يومك؟",
+"en": "How was your day?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 717
+},
+{
+"ar": "أنا متعب جدا",
+"en": "I am very tired.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 718
+},
+{
+"ar": "أنا جائع",
+"en": "I am hungry.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 719
+},
+{
+"ar": "أنا عطشان",
+"en": "I am thirsty.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 720
+},
+{
+"ar": "كم الساعة؟",
+"en": "What time is it?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 721
+},
+{
+"ar": "ما هو تاريخ اليوم؟",
+"en": "What is today's date?",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 722
+},
+{
+"ar": "الجو جميل اليوم",
+"en": "The weather is nice today.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 723
+},
+{
+"ar": "الجو بارد",
+"en": "It's cold.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 724
+},
+{
+"ar": "الجو حار",
+"en": "It's hot.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 725
+},
+{
+"ar": "عيد سعيد",
+"en": "Happy holidays.",
+"cat": "محادثة يومية",
+"kind": "phrase",
+"id": 726
+},
+{
+"ar": "أين الحمام؟",
+"en": "Where is the bathroom?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"uk": "Where is the toilet?",
+"id": 727
+},
+{
+"ar": "أين المطار؟",
+"en": "Where is the airport?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 728
+},
+{
+"ar": "أين محطة الحافلات؟",
+"en": "Where is the bus station?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 729
+},
+{
+"ar": "كيف أصل إلى الفندق؟",
+"en": "How do I get to the hotel?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 730
+},
+{
+"ar": "أريد حجز غرفة",
+"en": "I would like to book a room.",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 731
+},
+{
+"ar": "لدي حجز",
+"en": "I have a reservation.",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"uk": "I have a booking.",
+"id": 732
+},
+{
+"ar": "كم سعر الليلة؟",
+"en": "How much is it per night?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 733
+},
+{
+"ar": "هل الفطور مشمول؟",
+"en": "Is breakfast included?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 734
+},
+{
+"ar": "أريد تذكرة إلى لندن",
+"en": "I would like a ticket to London.",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 735
+},
+{
+"ar": "متى تغادر الطائرة؟",
+"en": "When does the plane leave?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 736
+},
+{
+"ar": "متى يصل القطار؟",
+"en": "When does the train arrive?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 737
+},
+{
+"ar": "أنا ضائع",
+"en": "I am lost.",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 738
+},
+{
+"ar": "هل يمكنك مساعدتي؟",
+"en": "Can you help me?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 739
+},
+{
+"ar": "خذني إلى هذا العنوان",
+"en": "Take me to this address.",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 740
+},
+{
+"ar": "هذا جواز سفري",
+"en": "This is my passport.",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 741
+},
+{
+"ar": "أنا هنا للسياحة",
+"en": "I am here for tourism.",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 742
+},
+{
+"ar": "أنا هنا للعمل",
+"en": "I am here for work.",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 743
+},
+{
+"ar": "هل يوجد إنترنت هنا؟",
+"en": "Is there internet here?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"uk": "Is there Wi-Fi here?",
+"id": 744
+},
+{
+"ar": "ما هي كلمة سر الواي فاي؟",
+"en": "What is the Wi-Fi password?",
+"cat": "السفر والفندق",
+"kind": "phrase",
+"id": 745
+},
+{
+"ar": "كم سعر هذا؟",
+"en": "How much is this?",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 746
+},
+{
+"ar": "هذا غالي جدا",
+"en": "This is too expensive.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 747
+},
+{
+"ar": "هل يوجد خصم؟",
+"en": "Is there a discount?",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 748
+},
+{
+"ar": "أريد أن أشتري هذا",
+"en": "I want to buy this.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 749
+},
+{
+"ar": "هل تقبلون البطاقة؟",
+"en": "Do you accept cards?",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 750
+},
+{
+"ar": "أريد أن أدفع نقدا",
+"en": "I want to pay in cash.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 751
+},
+{
+"ar": "هل عندك مقاس أكبر؟",
+"en": "Do you have a bigger size?",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 752
+},
+{
+"ar": "أريد طاولة لشخصين",
+"en": "A table for two, please.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 753
+},
+{
+"ar": "القائمة من فضلك",
+"en": "The menu, please.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 754
+},
+{
+"ar": "الحساب من فضلك",
+"en": "The check, please.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"uk": "The bill, please.",
+"id": 755
+},
+{
+"ar": "أنا نباتي",
+"en": "I am vegetarian.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 756
+},
+{
+"ar": "بدون سكر من فضلك",
+"en": "Without sugar, please.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 757
+},
+{
+"ar": "الطعام لذيذ جدا",
+"en": "The food is very delicious.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 758
+},
+{
+"ar": "أريد كوب ماء",
+"en": "I would like a glass of water.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 759
+},
+{
+"ar": "أريد فنجان قهوة",
+"en": "I would like a cup of coffee.",
+"cat": "التسوق والمطعم",
+"kind": "phrase",
+"id": 760
+},
+{
+"ar": "النجدة!",
+"en": "Help!",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 761
+},
+{
+"ar": "اتصل بالشرطة",
+"en": "Call the police.",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 762
+},
+{
+"ar": "اتصل بالإسعاف",
+"en": "Call an ambulance.",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 763
+},
+{
+"ar": "أحتاج إلى طبيب",
+"en": "I need a doctor.",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 764
+},
+{
+"ar": "أنا مريض",
+"en": "I am sick.",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"uk": "I am ill.",
+"id": 765
+},
+{
+"ar": "عندي صداع",
+"en": "I have a headache.",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 766
+},
+{
+"ar": "عندي حساسية من",
+"en": "I am allergic to",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 767
+},
+{
+"ar": "أين أقرب صيدلية؟",
+"en": "Where is the nearest pharmacy?",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"uk": "Where is the nearest chemist?",
+"id": 768
+},
+{
+"ar": "أين المستشفى؟",
+"en": "Where is the hospital?",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 769
+},
+{
+"ar": "فقدت محفظتي",
+"en": "I lost my wallet.",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 770
+},
+{
+"ar": "سرق هاتفي",
+"en": "My phone was stolen.",
+"cat": "الطوارئ والصحة",
+"kind": "phrase",
+"id": 771
+},
+{
+"ar": "عندي اجتماع اليوم",
+"en": "I have a meeting today.",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 772
+},
+{
+"ar": "أرسل لي بريدا إلكترونيا",
+"en": "Send me an email.",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 773
+},
+{
+"ar": "سأتصل بك لاحقا",
+"en": "I will call you later.",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 774
+},
+{
+"ar": "أنا أبحث عن عمل",
+"en": "I am looking for a job.",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 775
+},
+{
+"ar": "متى يبدأ الدوام؟",
+"en": "When does work start?",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 776
+},
+{
+"ar": "أنا طالب في الجامعة",
+"en": "I am a university student.",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 777
+},
+{
+"ar": "عندي امتحان غدا",
+"en": "I have an exam tomorrow.",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 778
+},
+{
+"ar": "هل أنهيت الواجب؟",
+"en": "Did you finish the homework?",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 779
+},
+{
+"ar": "أريد أن أتعلم الإنجليزية",
+"en": "I want to learn English.",
+"cat": "العمل والدراسة",
+"kind": "phrase",
+"id": 780
+}
+]
+}

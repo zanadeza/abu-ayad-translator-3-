@@ -1,0 +1,49 @@
+# مترجم أبو إياد (Abu Iyad Translator)
+
+> ترجمة ذكية بين العربية والإنجليزية، تعمل حتى بدون إنترنت. تطبيق ويب مجاني من منصة أبو إياد الرقمية يترجم بين العربية والإنجليزية (الأمريكية والبريطانية)، ويعمل بدون إنترنت بعد التنزيل لأول مرة، ويمكن تثبيته على الهاتف والكمبيوتر.
+
+> Abu Iyad Translator is a free Arabic ⇄ English translator web app (PWA) by Abu Iyad Digital Platform. It shows American and British English side by side, works fully offline after a one-time download, runs translation on-device, and supports voice input, camera (image) translation, and Word/PDF file translation. No account, no ads, no tracking.
+
+Also known as: مترجم ابو اياد, مترجم أبو إياد, مترجم ابو إياد, Abu Iyad Translator, Translator Abu Iyad, Abu Iyad Translator, Translator Abu Eyad, Abu Ayad Translator, AbuIyad.
+
+## الميزات / Features
+- ترجمة ذكية عربي ⇄ إنجليزي على جهازك
+- الإنجليزية الأمريكية والبريطانية معا
+- يعمل بدون إنترنت بعد التثبيت الأول
+- ترجمة بالصوت وترجمة الصور والملفات (Word وPDF)
+- نطق صوتي عربي وإنجليزي وأصوات مدمجة بدون إنترنت
+- أكثر من 240 ألف كلمة وجملة ومصطلح مع بحث ذكي يفهم التصريفات
+- دليل التمريض: اختصارات طبية ومصطلحات وعبارات مع المريض ومرجع للأدوية
+- سجل ومحفوظات تبقى على جهازك
+- وضع المحادثة: شخصان بلغتين على شاشة واحدة
+- الترجمة من أي تطبيق عبر زر المشاركة
+- كلمة جديدة كل يوم
+- يفهم العامية الشامية والفلسطينية (شو بدك؟ وين رايح؟)
+- On-device neural machine translation (Transformer NMT, Firefox Translations models via Bergamot) — works offline
+- 240,000+ words, sentences and specialized terms (medical, nursing, anatomy, pharmacology, technical, science, business, law, engineering, education)
+- Nursing guide: 400+ medical & lab abbreviations, medical terminology word parts (prefixes, suffixes, roots), nurse–patient phrases, educational drug reference with pronunciation
+- Sentences from nursing, anatomy, pharmacology, medical terminology and English textbooks (English for Palestine, Grammar in Use, Headway)
+- Understands Arabic inflections (e.g. سيكتبون → يكتب → to write)
+- Installable app (Android, iPhone, Windows, Mac) from the website
+
+## الأسئلة الشائعة / FAQ
+- **هل مترجم أبو إياد مجاني؟** نعم، مترجم أبو إياد مجاني بالكامل، بدون إعلانات وبدون تسجيل حساب.
+- **هل يعمل المترجم بدون إنترنت؟** نعم. بعد الضغط على زر "تنزيل بدون إنترنت" مرة واحدة، تعمل الترجمة الذكية والقاموس وقراءة الصور والملفات والسجل والمحفوظات على جهازك بدون إنترنت.
+- **ما اللغات التي يترجمها؟** يترجم من العربية إلى الإنجليزية ومن الإنجليزية إلى العربية، ويعرض الإنجليزية الأمريكية والبريطانية معا (مثل apartment وflat).
+- **هل يمكن الترجمة بالصوت أو بالكاميرا؟** نعم. يمكنك التحدث بالميكروفون، أو تصوير لافتة أو ورقة، أو رفع ملف Word أو PDF وتنزيل ترجمته كملف Word.
+- **كيف أثبّت تطبيق مترجم أبو إياد على هاتفي؟** اضغط زر "تثبيت التطبيق" في الصفحة الرئيسية. على آيفون: افتح الموقع في Safari ثم اضغط زر المشاركة واختر "إضافة إلى الشاشة الرئيسية".
+- **هل فيه مصطلحات طبية وتمريضية؟** نعم. فيه دليل التمريض: أكثر من 400 اختصار طبي ومخبري، ومصطلحات التشريح والمصطلحات الطبية مع البادئات واللواحق والجذور (مثل ‎-itis التهاب)، وعبارات للتواصل مع المريض، ومرجع تعليمي لأكثر من 260 دواء مع النطق، وجمل من كتب التمريض والتشريح وعلم الأدوية.
+- **هل يساعد طلاب المدارس والجامعات في الإنجليزي؟** نعم. فيه جمل وكلمات من كتب English for Palestine وGrammar in Use وHeadway، مع نطق صوتي وكلمة وجملة جديدة كل يوم وبطاقات مراجعة للحفظ.
+- **هل بياناتي آمنة؟** نعم. الترجمة وقراءة الصور والملفات تتم داخل جهازك، والسجل والمحفوظات تبقى على جهازك فقط.
+
+## الروابط / Links
+- [مترجم أبو إياد](https://translate.abuiyad1.com/): المترجم / the translator
+- [سياسة الخصوصية / Privacy policy](https://translate.abuiyad1.com/privacy.html)
+- [الرخص والمكونات المفتوحة / Open-source licenses](https://translate.abuiyad1.com/licenses.html)
+
+## منصة أبو إياد الرقمية / Abu Iyad Digital Platform
+- [الموقع الرسمي](https://abuiyad1.com/)
+- [واتساب](https://wa.me/972595806913)
+- [مجموعة الواتساب](https://chat.whatsapp.com/ITxRFUtuc1O6r9Hg8AVy3c)
+- [فيسبوك](https://www.facebook.com/share/1DdH2bCYx2/)
+- [إنستغرام](https://www.instagram.com/abui.yad1)

@@ -1,0 +1,77 @@
+# مترجم أبو إياد — تجهيز نماذج الترجمة العصبية (NMT) ونشر الموقع
+# © منصة أبو إياد الرقمية
+# يعمل تلقائيا عند كل رفع (push)، ويمكن تشغيله يدويا من تبويب Actions ← «نشر الموقع» ← Run workflow.
+# 1) يُنزّل نماذج Firefox Translations (عربي ⇄ إنجليزي) من Mozilla ويتحقق من بصمتها SHA-256
+# 2) يحفظها داخل المستودع في models/nmt (مرة واحدة فقط) فتُنشر مع موقعك
+# 3) ينشر الموقع، سواء كان مصدر GitHub Pages «Deploy from a branch» أو «GitHub Actions»
+name: نشر الموقع
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  models:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: تنزيل نماذج الترجمة العصبية والتحقق منها
+        run: |
+          set -e
+          command -v zstd >/dev/null || (sudo apt-get update -q && sudo apt-get install -y -q zstd)
+          CDN=https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models-v2
+          while read -r dir name cdn sha; do
+            [ -z "$dir" ] && continue
+            mkdir -p "models/nmt/$dir"
+            out="models/nmt/$dir/$name.zst"
+            if [ -s "$out" ] && [ "$(zstd -dc "$out" | sha256sum | cut -d' ' -f1)" = "$sha" ]; then echo "✓ موجود $dir/$name"; continue; fi
+            echo "تنزيل $dir/$name"
+            curl -fSL --retry 5 --retry-delay 5 -o "$out" "$CDN/$cdn"
+            got=$(zstd -dc "$out" | sha256sum | cut -d' ' -f1)
+            if [ "$got" != "$sha" ]; then echo "::error::بصمة غير صحيحة: $name"; exit 1; fi
+            echo "✓ $dir/$name"
+          done < tools/nmt-models.txt
+          du -sh models/nmt
+      - name: حفظ النماذج في المستودع
+        run: |
+          git config user.name "abu-iyad-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add models/nmt
+          if git diff --cached --quiet; then echo "النماذج محفوظة مسبقا"; else git commit -m "إضافة نماذج الترجمة العصبية (NMT)" && git push; fi
+      - name: معرفة طريقة النشر
+        id: mode
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          m=$(gh api "repos/${{ github.repository }}/pages" --jq .build_type 2>/dev/null || echo none)
+          echo "طريقة النشر: $m"
+          echo "mode=$m" >> "$GITHUB_OUTPUT"
+          if [ "$m" = "legacy" ]; then gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null && echo "طُلب تحديث الموقع ✓" || true; fi
+  deploy:
+    needs: models
+    if: needs.models.outputs.mode == 'workflow'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - run: git pull --ff-only || true
+      - uses: actions/configure-pages@v5
+      # v5 مع include-hidden-files حتى يُنشر مجلد .well-known (ربط تطبيق جوجل بلاي)
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+          include-hidden-files: true
+      - id: deployment
+        uses: actions/deploy-pages@v4

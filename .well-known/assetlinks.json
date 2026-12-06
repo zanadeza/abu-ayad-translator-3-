@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.abuiyad1.translate",
+    "sha256_cert_fingerprints": [
+      "PUT_PLAY_APP_SIGNING_SHA256_HERE",
+      "PUT_UPLOAD_KEY_SHA256_HERE"
+    ]
+  }
+}]

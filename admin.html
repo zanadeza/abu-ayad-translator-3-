@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="blue">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة التحكم — مترجم أبو إياد</title>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body{padding-bottom:30px}
+  .tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}
+  .tabs button{border:1px solid var(--border);background:var(--surface);border-radius:12px;padding:9px 14px;cursor:pointer;white-space:nowrap}
+  .tabs button.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+  .tab{display:none}.tab.on{display:block}
+  label.f{display:block;margin:10px 0}
+  label.f span{display:block;font-size:.85em;color:var(--muted);margin-bottom:4px}
+  .in,textarea.in,select.in{width:100%;max-width:none;border:1px solid var(--border);background:var(--surface-2);border-radius:10px;padding:9px 11px;min-height:auto;font-size:1em}
+  textarea.in{min-height:90px;resize:vertical}
+  .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:600px){.g2{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;font-size:.9em}
+  th,td{padding:8px 6px;border-bottom:1px solid var(--border);text-align:right;vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:.85em}
+  td.en{direction:ltr;text-align:left}
+  .soc{display:grid;grid-template-columns:1.2fr 1fr 2fr auto;gap:6px;margin-bottom:6px}
+  .note{background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:12px;padding:10px 12px;font-size:.88em}
+  pre.log{background:var(--surface-2);border-radius:10px;padding:10px;font-size:.8em;white-space:pre-wrap;direction:ltr;text-align:left;max-height:220px;overflow:auto}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <a class="icon-btn" href="index.html" title="العودة للمترجم"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a>
+  <a class="brand" href="admin.html"><img src="icons/icon-192.png" alt=""><span><b>لوحة التحكم</b><small>مترجم أبو إياد — منصة أبو إياد الرقمية</small></span></a>
+</div></header>
+<main>
+  <div class="note" style="margin-bottom:12px">كل التعديلات هنا تُحفظ كمسودة على جهازك فقط. لتظهر للزوار: اضغط <b>نشر إلى GitHub</b> من تبويب "النشر"، أو نزّل الملفات وارفعها يدويا إلى المستودع.</div>
+  <div class="tabs">
+    <button data-tab="settings" class="on">⚙️ إعدادات الموقع</button>
+    <button data-tab="data">🗂️ قاعدة البيانات</button>
+    <button data-tab="social">🔗 التواصل</button>
+    <button data-tab="domain">🌐 الدومين ومحركات البحث</button>
+    <button data-tab="notifs">🔔 الإشعارات</button>
+    <button data-tab="publish">🚀 النشر</button>
+  </div>
+
+  <section class="tab on" data-tab="settings"><div class="card">
+    <div class="g2">
+      <label class="f"><span>اسم الموقع</span><input class="in" data-k="siteName"></label>
+      <label class="f"><span>الاسم بالإنجليزية</span><input class="in ltr" data-k="siteNameEn"></label>
+      <label class="f"><span>اسم المنصة (صاحبة الحقوق)</span><input class="in" data-k="platform"></label>
+      <label class="f"><span>اسم المنصة بالإنجليزية</span><input class="in ltr" data-k="platformEn"></label>
+      <label class="f"><span>سنة الحقوق</span><input class="in" data-k="copyrightYear"></label>
+      <label class="f"><span>الثيم الافتراضي</span><select class="in" data-k="defaults.theme"><option value="blue">أبيض وأزرق</option><option value="sky">سماوي</option><option value="mint">نعناعي</option><option value="warm">بيج مريح للعين</option><option value="lavender">لافندر</option></select></label>
+      <label class="f"><span>الإنجليزية الافتراضية</span><select class="in" data-k="defaults.englishVariant"><option value="both">الاثنتان</option><option value="us">أمريكية</option><option value="uk">بريطانية</option></select></label>
+      <label class="f"><span>اقتراح تثبيت المحرك عند أول زيارة</span><select class="in" data-k="engine.askToInstallOnFirstVisit" data-type="bool"><option value="true">نعم</option><option value="false">لا</option></select></label>
+    </div>
+    <label class="f"><span>الشعار النصي (يظهر في صفحة حول)</span><input class="in" data-k="tagline"></label>
+    <label class="f"><span>إعلان يظهر أعلى الموقع (اتركه فارغا لإخفائه)</span><input class="in" data-k="announcement"></label>
+    <div class="card" style="background:var(--surface-2,#eef2f8);margin:10px 0"><b>🔔 إشعار داخل التطبيق (يظهر للمستخدمين في الرئيسية)</b>
+      <div class="g2">
+        <label class="f"><span>تفعيل الإشعار</span><select class="in" data-k="notice.enabled" data-type="bool"><option value="false">مخفي</option><option value="true">ظاهر</option></select></label>
+        <label class="f"><span>نوع الإشعار</span><select class="in" data-k="notice.style"><option value="info">معلومة (أزرق)</option><option value="update">تحديث جديد (أخضر)</option><option value="warn">تنبيه (أصفر)</option></select></label>
+        <label class="f"><span>رقم الإشعار (غيّره ليظهر من جديد لمن أغلقه)</span><input class="in" data-k="notice.id"></label>
+        <label class="f"><span>العنوان</span><input class="in" data-k="notice.title"></label>
+        <label class="f"><span>رابط (اختياري)</span><input class="in ltr" data-k="notice.link"></label>
+        <label class="f"><span>نص الرابط</span><input class="in" data-k="notice.linkText"></label>
+      </div>
+      <label class="f"><span>نص الإشعار</span><textarea class="in" data-k="notice.text"></textarea></label>
+    </div>
+    <label class="f"><span>عنوان صفحة حول</span><input class="in" data-k="about.title"></label>
+    <label class="f"><span>نص صفحة حول</span><textarea class="in" data-k="about.text"></textarea></label>
+    <label class="f"><span>مميزات (ميزة في كل سطر)</span><textarea class="in" data-k="about.features" data-type="lines"></textarea></label>
+    <label class="f"><span>ملفات قواعد البيانات (ملف في كل سطر — أضف ملفات جديدة داخل مجلد data)</span><textarea class="in ltr" data-k="dataFiles" data-type="lines" style="min-height:60px"></textarea></label>
+  </div></section>
+
+  <section class="tab" data-tab="data">
+    <div class="card">
+      <div class="row sb">
+        <label class="f" style="flex:1;margin:0"><span>الملف</span><select class="in" id="fileSel"></select></label>
+        <div class="row" style="margin-top:20px"><button class="btn" id="newDb">➕ قاعدة بيانات جديدة</button><button class="btn ghost" id="reloadFile">إعادة التحميل من الموقع</button></div>
+      </div>
+      <p class="muted" id="dataStats" style="font-size:.85em"></p>
+    </div>
+    <div class="card">
+      <b id="formTitle">➕ إضافة كلمة/عبارة</b>
+      <div class="g2">
+        <label class="f"><span>العربية</span><input class="in" id="fAr"></label>
+        <label class="f"><span>الإنجليزية (الأمريكية)</span><input class="in ltr" id="fEn"></label>
+        <label class="f"><span>البريطانية (فقط إذا كانت مختلفة)</span><input class="in ltr" id="fUk"></label>
+        <label class="f"><span>الفئة</span><input class="in" id="fCat" list="catList"><datalist id="catList"></datalist></label>
+        <label class="f"><span>النوع</span><select class="in" id="fKind"><option value="word">كلمة</option><option value="phrase">عبارة/جملة</option><option value="term">مصطلح</option></select></label>
+        <label class="f"><span>طريقة النطق بالعربي (اختياري، مثل: فيمَر)</span><input class="in" id="fPron"></label>
+        <label class="f"><span>شرح قصير (اختياري)</span><input class="in" id="fDef"></label>
+      </div>
+      <div class="row"><button class="btn" id="saveEntry">حفظ</button><button class="btn ghost" id="cancelEdit">مسح النموذج</button></div>
+    </div>
+    <div class="card">
+      <b>📥 استيراد بالجملة</b>
+      <p class="muted" style="font-size:.85em">ملف <b>Excel (xlsx)</b> أو CSV أو JSON. الصف الأول عناوين الأعمدة بأي ترتيب: <code>ar</code> (العربية) و<code>en</code> (الإنجليزية) إلزاميان، والباقي اختياري: <code>uk</code> و<code>cat</code> (الفئة) و<code>kind</code> (word أو phrase أو term) و<code>pron</code> (النطق) و<code>def</code> (شرح). تقبل العناوين بالعربي أيضا: عربي، إنجليزي، فئة، نوع، نطق، شرح. بدون عناوين: العمود الأول عربي والثاني إنجليزي.</p>
+      <div class="row"><label class="btn ghost">اختيار ملف<input type="file" id="importData" accept=".xlsx,.xls,.csv,.tsv,.json,.txt" hidden></label><button class="btn ghost" id="tplDl">⬇️ تنزيل نموذج Excel جاهز</button><label class="row" style="gap:6px;font-size:.9em"><input type="checkbox" id="skipDup" checked> تخطي المكرر</label></div>
+    </div>
+    <div class="card">
+      <div class="search"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="dq" placeholder="ابحث في قاعدة البيانات..."></div>
+      <div class="row" style="margin-bottom:8px"><button class="btn danger" id="delSel" disabled>🗑️ حذف المحدد (<span id="selCount">0</span>)</button><button class="btn ghost" id="delAllRes">حذف كل نتائج البحث</button><select class="in" id="kindFilter" style="width:auto"><option value="">كل الأنواع</option><option value="word">كلمات</option><option value="phrase">جمل</option><option value="term">مصطلحات</option></select></div>
+      <div style="overflow-x:auto"><table><thead><tr><th><input type="checkbox" id="selAll" title="تحديد الكل"></th><th>العربية</th><th>English</th><th>UK</th><th>الفئة</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+      <div class="between"><button class="btn ghost hide" id="dMore">عرض المزيد</button></div>
+    </div>
+  </section>
+
+  <section class="tab" data-tab="social"><div class="card">
+    <p class="muted" style="font-size:.85em;margin-top:0">الأيقونات المتاحة: facebook, instagram, whatsapp, telegram, youtube, tiktok, x, globe. لرابط واتساب استخدم: https://wa.me/970XXXXXXXXX</p>
+    <div id="socRows"></div>
+    <button class="btn ghost" id="addSoc">➕ إضافة منصة</button>
+    <div class="g2" style="margin-top:12px">
+      <label class="f"><span>البريد الإلكتروني</span><input class="in ltr" data-k="contact.email"></label>
+      <label class="f"><span>رقم الهاتف</span><input class="in ltr" data-k="contact.phone"></label>
+      <label class="f"><span>رقم واتساب لاستقبال بلاغات الترجمة (بدون + أو أصفار، مثل 972595806913)</span><input class="in ltr" data-k="report.whatsapp"></label>
+    </div>
+  </div></section>
+
+  <section class="tab" data-tab="domain">
+    <div class="card">
+      <b>1) رابط الموقع</b>
+      <p class="muted" style="font-size:.85em">بعد شراء الدومين وربطه (الخطوات في README)، اكتب الرابط الكامل هنا، مثلا <code>https://abuiyad1.com/</code> أو <code>https://translate.abuiyad1.com/</code>. ويمكنك استخدام رابط GitHub Pages مؤقتا.</p>
+      <label class="f"><span>رابط الموقع</span><input class="in ltr" data-k="seo.siteUrl" placeholder="https://translate.example.com/"></label>
+      <b>2) رموز التحقق (اختياري)</b>
+      <label class="f"><span>رمز تحقق Google Search Console (قيمة content فقط)</span><input class="in ltr" data-k="seo.googleVerification" placeholder="AbCdEf123..."></label>
+      <label class="f"><span>رمز تحقق Bing Webmaster (قيمة content فقط)</span><input class="in ltr" data-k="seo.bingVerification" placeholder="1234ABCD..."></label>
+      <b>3) النشر</b>
+      <p class="muted" style="font-size:.85em">ينشئ ويحدّث تلقائيا: ملف <code>CNAME</code> للدومين، و<code>sitemap.xml</code>، و<code>robots.txt</code>، و<code>llms.txt</code> لمساعدات الذكاء الاصطناعي، وعلامات Google وفيسبوك وواتساب داخل الصفحة. يستخدم بيانات GitHub من تبويب "النشر".</p>
+      <div class="row"><button class="btn" id="seoPublish">نشر ملفات الدومين ومحركات البحث</button><button class="btn ghost" id="seoDownload">أو تنزيل الملفات</button></div>
+      <pre class="log hide" id="seoLog"></pre>
+    </div>
+    <div class="card">
+      <b>4) بعد النشر: سجّل موقعك</b>
+      <ol style="line-height:2;font-size:.92em;padding-right:20px">
+        <li>افتح <a href="https://search.google.com/search-console" target="_blank" rel="noopener">Google Search Console</a> وأضف موقعك، ثم أرسل <code>sitemap.xml</code> من قسم "خرائط المواقع".</li>
+        <li>افتح <a href="https://www.bing.com/webmasters" target="_blank" rel="noopener">Bing Webmaster Tools</a> واختر "استيراد من Google Search Console" (Bing يغذي ChatGPT وCopilot وغيرهما).</li>
+        <li>اختبر الصفحة في <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">اختبار النتائج المنسقة</a> و<a href="https://pagespeed.web.dev" target="_blank" rel="noopener">PageSpeed</a>.</li>
+        <li>انشر رابط الموقع على صفحاتك في فيسبوك وإنستغرام وواتساب؛ الروابط الخارجية تسرّع ظهوره.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tab" data-tab="notifs">
+    <div class="card">
+      <b>🔔 إرسال إشعار لكل المستخدمين</b>
+      <p class="muted" style="font-size:.85em">يصل الإشعار لمن فعّل الإشعارات عند فتح التطبيق، وكل بضع ساعات أثناء فتحه، وفي الخلفية على أندرويد للتطبيق المثبت. بعد الإضافة اضغط "نشر" في تبويب النشر.</p>
+      <div class="g2">
+        <label class="f"><span>العنوان</span><input class="in" id="nTitle" placeholder="كتاب جديد 📘"></label>
+        <label class="f"><span>رابط عند الضغط (اختياري)</span><input class="in ltr" id="nUrl" placeholder="./#/medical"></label>
+      </div>
+      <label class="f"><span>النص</span><textarea class="in" id="nBody" placeholder="أضفنا 500 مصطلح طبي جديد..."></textarea></label>
+      <button class="btn" id="nAdd">➕ إضافة الإشعار</button>
+    </div>
+    <div class="card"><b>الإشعارات الحالية</b><div id="nList" style="margin-top:8px"></div></div>
+  </section>
+
+  <section class="tab" data-tab="publish">
+    <div class="card">
+      <b>🚀 النشر المباشر إلى GitHub</b>
+      <p class="muted" style="font-size:.85em">أنشئ مفتاح وصول (Fine-grained token) من GitHub ← Settings ← Developer settings ← Personal access tokens، وامنحه صلاحية <b>Contents: Read and write</b> على مستودع الموقع فقط. المفتاح يُحفظ على هذا الجهاز فقط ولا يُرسل لأي مكان غير GitHub.</p>
+      <div class="g2">
+        <label class="f"><span>اسم المستخدم في GitHub</span><input class="in ltr" id="ghOwner" placeholder="abuayad"></label>
+        <label class="f"><span>اسم المستودع</span><input class="in ltr" id="ghRepo" placeholder="abuayad.github.io"></label>
+        <label class="f"><span>الفرع</span><input class="in ltr" id="ghBranch" placeholder="main"></label>
+        <label class="f"><span>مفتاح الوصول (Token)</span><input class="in ltr" id="ghToken" type="password" placeholder="github_pat_..."></label>
+      </div>
+      <label class="row" style="gap:6px;font-size:.9em"><input type="checkbox" id="ghRemember"> تذكر المفتاح على هذا الجهاز</label>
+      <div class="row" style="margin-top:10px"><button class="btn" id="publishBtn">نشر الإعدادات وقواعد البيانات والإشعارات</button></div>
+      <pre class="log hide" id="pubLog"></pre>
+    </div>
+    <div class="card">
+      <b>⬇️ أو تنزيل الملفات ورفعها يدويا</b>
+      <p class="muted" style="font-size:.85em">نزّل الملف ثم ارفعه إلى المستودع في نفس المسار (استبدل القديم): <code>config.json</code> في المجلد الرئيسي، وملفات القاموس داخل <code>data/</code>.</p>
+      <div class="row"><button class="btn ghost" id="dlConfig">config.json</button><button class="btn ghost" id="dlData">ملف القاموس الحالي</button></div>
+    </div>
+    <div class="card">
+      <b>🧹 المسودات</b>
+      <p class="muted" style="font-size:.85em">لإلغاء كل التعديلات غير المنشورة والرجوع لنسخة الموقع الحالية.</p>
+      <button class="btn danger" id="discard">تجاهل المسودات</button>
+    </div>
+  </section>
+  <footer class="copy">© منصة أبو إياد الرقمية — جميع الحقوق محفوظة</footer>
+</main>
+<div class="toast" id="toast"></div>
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>
