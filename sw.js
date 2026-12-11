@@ -1,7 +1,7 @@
 // عامل الخدمة: يحفظ التطبيق وقواعد البيانات والمكتبات للعمل بدون إنترنت
 // © منصة أبو إياد الرقمية
 // عند تعديل ملفات التطبيق (HTML/CSS/JS) غيّر رقم الإصدار هنا ليحصل المستخدمون على التحديث.
-const VERSION = 'v3.28.0';
+const VERSION = 'v3.29.0';
 const APP_CACHE = 'abu-ayad-app-' + VERSION;
 const DATA_CACHE = 'abu-ayad-data';
 const LIB_CACHE = 'abu-ayad-lib'; // المكتبات الكبيرة: تبقى بين الإصدارات ولا يعاد تحميلها
@@ -12,7 +12,7 @@ const APP_FILES = [
   'js/voices.js', 'js/ocr.js', 'js/files.js',
   'fonts/plex-arabic-400.woff2', 'fonts/plex-arabic-500.woff2', 'fonts/plex-arabic-600.woff2', 'fonts/plex-arabic-700.woff2',
   'fonts/plex-latin-400.woff2', 'fonts/plex-latin-500.woff2', 'fonts/plex-latin-600.woff2', 'fonts/plex-latin-700.woff2',
-  'favicon.ico', 'icons/favicon-32.png', 'icons/favicon-16.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'js/seo.js', 'js/dialect.js', 'js/extras.js', 'js/nmt.js', 'js/fx-worker.js',
+  'favicon.ico', 'icons/favicon-32.png', 'icons/favicon-16.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'js/seo.js', 'js/dialect.js', 'js/extras.js', 'js/nmt.js', 'js/fx-worker.js', 'js/dl.js',
 ];
 // مكتبات المحرك الذكي (تُحفظ من أول زيارة)
 const CORE_LIB = ['lib/transformers.min.js', 'lib/ort-wasm-simd-threaded.jsep.mjs', 'lib/ort-wasm-simd-threaded.jsep.wasm'];
@@ -21,7 +21,7 @@ const DATA_FILES = ['config.json', 'data/dictionary.json', 'data/us-uk.json', 'd
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const app = await caches.open(APP_CACHE);
-    await app.addAll(APP_FILES);
+    await Promise.all(APP_FILES.map(f => app.add(new Request(f, { cache: 'reload' })).catch(() => {})));
     const lib = await caches.open(LIB_CACHE);
     for (const f of CORE_LIB) if (!(await lib.match(f))) { try { await lib.add(f); } catch {} }
     const data = await caches.open(DATA_CACHE);
@@ -65,42 +65,41 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  // قواعد البيانات الكبيرة: من الجهاز فورا (سريع وبدون استهلاك إنترنت)، وتُحدَّث في الخلفية
+  // قواعد البيانات الكبيرة: من الجهاز فورا (بدون إعادة تنزيل عند كل فتح — كان هذا يثقل التطبيق)
+  // وتُحدَّث مرة واحدة مع كل إصدار جديد (انظر refreshData)
   if (url.pathname.includes('/data/') && url.pathname.endsWith('.json')) {
     e.respondWith((async () => {
       const cache = await caches.open(DATA_CACHE);
       const key = url.origin + url.pathname;
       const hit = await cache.match(key);
-      const net = fetch(req, { cache: 'no-cache' }).then(r => { if (r.ok) cache.put(key, r.clone()); return r; });
-      if (hit) { e.waitUntil(net.catch(() => {})); return hit; }
-      try { return await net; } catch { return new Response('{}', { headers: { 'Content-Type': 'application/json' } }); }
+      if (hit) return hit;
+      try { const r = await fetch(req); if (r.ok) await cache.put(key, r.clone()); return r; }
+      catch { return new Response('{}', { headers: { 'Content-Type': 'application/json' } }); }
     })());
     return;
   }
-  // الإعدادات: من الشبكة أولا (لتصل تحديثاتك من GitHub)، ومن الجهاز عند انقطاع الإنترنت
+  // الإعدادات: من الشبكة إذا كانت سريعة، وإلا من الجهاز فورا (لا انتظار بدون إنترنت)
   if (url.pathname.endsWith('.json') && !url.pathname.endsWith('manifest.webmanifest')) {
     e.respondWith((async () => {
       const cache = await caches.open(DATA_CACHE);
       const key = url.origin + url.pathname;
-      try {
-        const r = await Promise.race([fetch(req, { cache: 'no-cache' }), timeout(5000)]);
-        if (r.ok) cache.put(key, r.clone());
-        return r;
-      } catch {
-        return (await cache.match(key)) || new Response('{}', { headers: { 'Content-Type': 'application/json' } });
-      }
+      const hit = await cache.match(key);
+      const net = fetch(req, { cache: 'no-cache' }).then(r => { if (r.ok) cache.put(key, r.clone()); return r; });
+      if (!hit) { try { return await net; } catch { return new Response('{}', { headers: { 'Content-Type': 'application/json' } }); } }
+      e.waitUntil(net.catch(() => {}));
+      if (!navigator.onLine) return hit;
+      try { return await Promise.race([net.then(r => r.clone()), timeout(1200)]); } catch { return hit; }
     })());
     return;
   }
 
-  // صفحات التنقل
+  // صفحات التنقل: الواجهة من الجهاز فورا (سريع جدا وبدون إنترنت)، وتُحدَّث في الخلفية
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
-      try { return await Promise.race([fetch(req), timeout(3500)]); }
-      catch {
-        const page = ['admin.html', 'privacy.html', 'licenses.html'].find(p => url.pathname.endsWith(p)) || 'index.html';
-        return (await caches.match(page, { ignoreSearch: true })) || (await caches.match('./'));
-      }
+      const page = ['admin.html', 'privacy.html', 'licenses.html'].find(p => url.pathname.endsWith(p)) || 'index.html';
+      const hit = (await caches.match(page, { ignoreSearch: true })) || (page === 'index.html' ? await caches.match('./') : null);
+      if (hit) return hit;
+      try { return await fetch(req); } catch { return (await caches.match('index.html')) || new Response('', { status: 504 }); }
     })());
     return;
   }
@@ -116,6 +115,21 @@ self.addEventListener('fetch', (e) => {
     } catch { return new Response('', { status: 504 }); }
   })());
 });
+
+// ===== تحديث قواعد البيانات المحفوظة مرة واحدة لكل إصدار (فقط الملفات التي تغيّرت) =====
+async function refreshData() {
+  const cache = await caches.open(DATA_CACHE);
+  for (const req of await cache.keys()) {
+    try {
+      const old = await cache.match(req);
+      const h = {}; const et = old.headers.get('ETag'), lm = old.headers.get('Last-Modified');
+      if (et) h['If-None-Match'] = et; else if (lm) h['If-Modified-Since'] = lm;
+      const r = await fetch(req.url, { cache: 'no-store', headers: h });
+      if (r.status === 200 && (!et || r.headers.get('ETag') !== et)) await cache.put(req, r);
+    } catch { return; }
+  }
+}
+self.addEventListener('message', (e) => { if (e.data === 'refresh-data') e.waitUntil(refreshData()); });
 
 // ===== الإشعار اليومي بكلمة اليوم (يعمل على أندرويد/كروم عند تثبيت التطبيق) =====
 async function showWod() {

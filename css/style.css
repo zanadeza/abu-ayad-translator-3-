@@ -400,3 +400,42 @@ body.gated{overflow:hidden}
 .pend-approx{margin-top:8px;font-size:.95em}
 .pend-approx summary{cursor:pointer;color:var(--primary)}
 .pend-approx div{margin-top:4px;color:var(--muted)}
+
+/* ===== v3.29: سرعة وثبات على كل الأجهزة والشاشات ===== */
+.page{contain:layout style}
+.page.active{animation-duration:.12s}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,video,canvas,svg{max-width:100%}
+textarea,input,select,button{font:inherit;max-width:100%}
+
+.card,.tile,.item{overflow-wrap:anywhere}
+/* التطبيق المثبت: لا نعرض صندوق التعريف، تفتح الترجمة مباشرة */
+@media (display-mode:standalone),(display-mode:fullscreen),(display-mode:minimal-ui){.seo-info{display:none!important}}
+body:not(.booted) .seo-info{display:none}
+/* شاشات صغيرة جدا (هواتف قديمة 320px) */
+@media (max-width:360px){
+  main{padding:6px 8px 10px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:8px}
+  .quick-row{gap:8px}
+  .st-grid{grid-template-columns:repeat(2,1fr)}
+  .rate-row{grid-template-columns:1fr 1fr}
+  .nav a .pill{width:46px}
+  .nav a{font-size:.72em}
+  h1.page-title{font-size:1.2em}
+  .modal .card{padding:14px;border-radius:20px}
+}
+/* الشاشة بالعرض (هاتف مقلوب) أو شاشات قصيرة */
+@media (max-height:480px) and (orientation:landscape){
+  body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+  .nav a .pill{height:24px}
+  .modal .card{max-height:96vh}
+}
+/* أجهزة لوحية وكمبيوتر */
+@media (min-width:1024px){main,.nav-in{max-width:900px}}
+/* أجهزة ضعيفة أو من يفضّل تقليل الحركة */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+/* شريط تنزيل صغير لا يزاحم شاشة الترجمة */
+#setupCard{padding:10px 14px;margin-bottom:10px!important}
+#setupCard .keep-open,#setupCard #setupBatch,#setupCard #setupExtra,#setupCard #setupStep,#setupCard>small{display:none!important}
+#setupCard .progress{margin:6px 0 0;height:6px}
+#setupCard .row{margin-top:2px!important;font-size:.8em!important}

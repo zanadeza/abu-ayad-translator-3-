@@ -132,14 +132,14 @@
 
 <main>
   <!-- الرئيسية -->
-  <section class="page" data-page="home">
+  <section class="page active" data-page="home">
     <div class="install-card hide" id="installCard">
       <img src="icons/icon-192.png" alt="" width="48" height="48">
       <div class="body"><b>ثبّت تطبيق مترجم أبو إياد</b><small>يفتح من شاشة جهازك ويعمل بدون إنترنت</small></div>
       <button class="btn" id="installCardBtn"><svg class="ico sm"><use href="#i-install"/></svg>تثبيت</button>
     </div>
     <div class="card hide" id="setupCard" style="margin-bottom:12px">
-      <div class="keep-open">⚠️ أبقِ التطبيق مفتوحا حتى يكتمل تنزيل الترجمة بدون إنترنت</div>
+      <div class="keep-open">✓ استخدم التطبيق عادي أثناء التنزيل — يكمل من حيث وقف إذا انقطع النت</div>
       <div class="row sb" style="font-size:.9em"><b><span class="spinner" style="color:var(--primary);vertical-align:-3px"></span> جاري تجهيز المترجم للعمل بدون إنترنت</b><b id="setupPct">0%</b></div>
       <div class="progress"><i id="setupBar"></i></div>
       <div class="row sb" style="margin-top:6px;font-size:.85em"><b id="setupBatch"></b><b id="setupCount"></b></div>
@@ -421,7 +421,7 @@
   <section class="page" data-page="about">
     <div class="card hero"><img src="icons/icon-192.png" alt=""><h2 id="aboutTitle"></h2><p id="aboutTagline"></p></div>
     <div class="card"><p id="aboutText" style="margin-top:0"></p><div id="aboutFeatures"></div></div>
-    <div class="card"><div class="row sb"><span class="muted">الإصدار</span><b id="appVersion"></b></div><div class="row sb" style="margin-top:6px"><span class="muted">قاعدة البيانات</span><b id="aboutDb"></b></div></div>
+    <div class="card"><div class="row sb"><span class="muted">الإصدار</span><b id="appVersion">3.29.0</b></div><div class="row sb" style="margin-top:6px"><span class="muted">قاعدة البيانات</span><b id="aboutDb"></b></div></div>
     <h2 class="sec">قواعد البيانات والمصادر</h2>
     <div class="card" id="aboutSources" style="font-size:.88em"></div>
     <div class="card muted" style="font-size:.85em" id="aboutRights"></div>
